@@ -7,6 +7,13 @@ LOCAL_PATH := $(call my-dir)
 ifeq ($(TARGET_DEVICE),pearl)
 
 # dtbo is built from the PEARL kernel DTS and must not be replaced by the stock radio image.
+PEARL_KERNEL_DTBO := $(PRODUCT_OUT)/obj/KERNEL_OBJ/arch/arm64/boot/dts/vendor/mediatek/pearl.dtbo
+PEARL_DTBO_IMAGE := $(PRODUCT_OUT)/obj/PACKAGING/pearl_dtbo_intermediates/dtbo.img
+
+$(PEARL_DTBO_IMAGE): $(INSTALLED_KERNEL_TARGET) $(TOPDIR)/system/libufdt/utils/src/mkdtboimg.py
+	@mkdir -p $(dir $@)
+	$(hide) python3 $(TOPDIR)/system/libufdt/utils/src/mkdtboimg.py create $@ --page_size=2048 $(PEARL_KERNEL_DTBO)
+
 $(call add-radio-file-sha1-checked,radio/apusys.img,08d40d84a6306a2ae2455b0cdbca1f2f30c0ff13)
 $(call add-radio-file-sha1-checked,radio/audio_dsp.img,e6cceb9c5b2a0e383810dde34c7c6f0890811d4e)
 $(call add-radio-file-sha1-checked,radio/ccu.img,02902fde8cd76c3f0787f6d80f5ddfadc4e0140f)
