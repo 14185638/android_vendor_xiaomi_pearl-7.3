@@ -25,6 +25,3 @@ AB_OTA_PARTITIONS += \
     sspm \
     tee \
     vcp
-
-# Package the dtbo compiled from PEARL kernel DTS instead of the stock radio image.
-BOARD_PREBUILT_DTBOIMAGE := $(PRODUCT_OUT)/obj/PACKAGING/pearl_dtbo_intermediates/dtbo.img
