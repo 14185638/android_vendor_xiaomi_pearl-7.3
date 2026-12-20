@@ -24,7 +24,8 @@ $(call add-radio-file-sha1-checked,radio/spmfw.img,1e030a8ef5c187bf2e7e0e34ed4d5
 $(call add-radio-file-sha1-checked,radio/sspm.img,6f04878886138d5acb7a43dbd3bc7662213b5ef1)
 $(call add-radio-file-sha1-checked,radio/tee.img,62111adf412230fd6348c15403880550e26ce69d)
 $(call add-radio-file-sha1-checked,radio/vcp.img,b5cf7b79156e2cec3cd00f98443e7a0feb314f6a)
-$(call add-radio-file-sha1-checked,radio/preloader_raw.img,566b02654b368b655b6045c3fc48090c534c2422)
+# TEMP: preloader_aristotle_eng.bin (sha1 d9399d4faeea64cf82b2675aa6b26bd8cbd75e36), zero-padded 3920B to 4096B boundary (503808B)
+$(call add-radio-file-sha1-checked,radio/preloader_raw.img,12b951ed997fb80511c7cc43796969262ef21d9f)
 $(call add-radio-file-sha1-checked,radio/logo.img,93126ccf572eaafa16704a999abd8f4c31dcf9c7)
 
 endif
