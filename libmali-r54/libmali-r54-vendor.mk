@@ -27,13 +27,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_mf_superresolution
 
 PRODUCT_PACKAGES += \
-    vendor_lib_egl_libGLES_mali_so \
-    vendor_lib_arm_graphics-V5-ndk_so \
-    vendor_lib_arm_mali_platform-V2-ndk_so \
-    vendor_lib_libarm_egl_properties_sysprop_so \
-    vendor_lib_libarm_gralloc_properties_sysprop_so \
-    vendor_lib_libarm_mali_config_sysprops_so \
-    vendor_lib_libmtk_mali_user_so \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_arm_mali_platform-V2-ndk_so \
