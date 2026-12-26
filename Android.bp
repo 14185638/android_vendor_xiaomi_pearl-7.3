@@ -5596,7 +5596,7 @@ cc_prebuilt_library_shared {
                 "libladder",
                 "libcomposer_ext",
                 "libdmabufheap",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libdpframework",
                 "libged",
                 "libgralloc_extra",
@@ -5790,7 +5790,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libpq_sec",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "vendor.mediatek.hardware.pq_aidl-V7-ndk",
                 "libcomposer_ext",
                 "libui",
@@ -6184,7 +6184,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libc++",
                 "libc",
                 "libm",
@@ -9994,6 +9994,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libnputils",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libnputils.so",
+            ],
+            shared_libs: [
+                "libui",
+                "libnativewindow",
+                "liblog",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libomp",
     owner: "xiaomi",
     strip: {
@@ -10175,7 +10203,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libc++",
                 "libc",
                 "libm",
@@ -10203,7 +10231,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libc++",
                 "libc",
                 "libm",
@@ -10463,7 +10491,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libhardware",
                 "libhardware_legacy",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libpqxmlparser",
                 "libc++",
                 "libc",
@@ -16858,7 +16886,7 @@ cc_prebuilt_library_shared {
                 "libdmabufheap",
                 "libpqsharememory",
                 "libpq_sec",
-                "libtinyxml2",
+                "libtinyxml2-v34",
                 "libpqxmlparser",
                 "libpqcustutils",
                 "vendor.mediatek.hardware.mmlpq-V4-ndk",

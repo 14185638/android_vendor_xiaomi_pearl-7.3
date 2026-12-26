@@ -227,7 +227,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/smartcharging_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/smartcharging_init.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/tee-supplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee-supplicant.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
@@ -600,6 +599,7 @@ PRODUCT_PACKAGES += \
     libmtkutils \
     libmvpu_wrapper \
     libneuron_graph_delegate.mtk \
+    libnputils \
     libomp \
     libpqcustutils \
     libpqframework \
@@ -962,7 +962,6 @@ PRODUCT_PACKAGES += \
     manifest_cameraprovider.xml \
     manifest_hwcomposer.xml \
     manifest_media_c2_default.xml \
-    manifest_mmlpq.xml \
     manifest_vendor.dolby.hardware.dms.xml \
     mapper.mediatek.xml \
     vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
@@ -981,7 +980,6 @@ PRODUCT_PACKAGES += \
     camerahalserver \
     mtkfusionrild \
     vendor.dolby.hardware.dms@2.0-service \
-    vendor.mediatek.hardware.mmlpq@V1-service \
     vendor.mediatek.hardware.mms-service \
     vendor.mediatek.hardware.pq_aidl-service \
     vendor.xiaomi.hardware.displayfeature_aidl-service \
@@ -1407,3 +1405,40 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_param.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_mapping.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_param.db
+
+# 13T-schema l16s display/PQ XMLs and disp0 LUTs
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/odm/etc/dsi_l16s_36_02_0a_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_l16s_36_02_0a_dsc_vdo_mi.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/l16s_36_02_0a_dsc_vdo_pq.xml:$(TARGET_COPY_OUT_ODM)/etc/l16s_36_02_0a_dsc_vdo_pq.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/l16s_36_02_0a_dsc_vdo_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/l16s_36_02_0a_dsc_vdo_pq.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/cust_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_pq.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/cct_pcc.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/cct_pcc.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLutInfo.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_0.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_1.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_2.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_3.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_4.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_5.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_6.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_7.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_8.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_9.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_10.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_11.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_12.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_13.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_14.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_15.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_16.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_17.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_18.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_19.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_20.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_21.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_22.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_23.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_24.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_25.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_26.txt \
+    vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_27.txt
