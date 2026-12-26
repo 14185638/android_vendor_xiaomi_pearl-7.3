@@ -516,16 +516,12 @@ PRODUCT_PACKAGES += \
     libcamalgo.platform \
     libcamalgo.utility \
     libcamalgo.warp \
-    libcamera_metadata \
     libcamera_scene \
     libcameraplatforminfoxiaomi \
     libcamlog \
     libcdsprpc \
     libceres \
-    libcodec2_aidl \
     libcodec2_fsr \
-    libcodec2_hal_common \
-    libcodec2_hidl_plugin \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
@@ -559,7 +555,6 @@ PRODUCT_PACKAGES += \
     libgwsdv3-ril \
     libgz_uree \
     libheichal \
-    libhidltransport \
     libhis_face_tracking \
     libhis_motion_tracker \
     libimagebuffer_wrapper \
@@ -623,8 +618,6 @@ PRODUCT_PACKAGES += \
     libsilkybrightnesscore \
     libsmartcharging \
     libsn100u_fw \
-    libstagefright_aidl_bufferpool2 \
-    libstagefright_bufferpool@2.0.1 \
     libtextclassifier_hash \
     libtflite \
     libthha \
@@ -954,7 +947,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmlpq-V3-ndk \
     vendor.mediatek.hardware.mmlpq-V4-ndk \
     vendor.mediatek.hardware.mms-V1-ndk \
-    vendor.mediatek.hardware.mtkpower@1.0 \
     vendor.mediatek.hardware.mtkradioex@2.0 \
     vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
