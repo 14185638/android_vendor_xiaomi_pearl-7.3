@@ -961,7 +961,6 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils_aidl.xml \
     manifest_cameraprovider.xml \
     manifest_hwcomposer.xml \
-    manifest_media_c2_V1_1_default.xml \
     manifest_media_c2_default.xml \
     manifest_mmlpq.xml \
     manifest_vendor.dolby.hardware.dms.xml \
