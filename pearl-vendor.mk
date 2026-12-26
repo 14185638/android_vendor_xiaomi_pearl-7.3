@@ -929,7 +929,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.ccap@1.0 \
     vendor.mediatek.hardware.camera.device@3.6 \
     vendor.mediatek.hardware.camera.frhandler@1.0 \
-    vendor.mediatek.hardware.camera.isphal-V1-ndk \
+    vendor.mediatek.hardware.camera.isphal-V1-ndk_vendor \
     vendor.mediatek.hardware.camera.isphal@1.0 \
     vendor.mediatek.hardware.camera.isphal@1.1 \
     vendor.mediatek.hardware.camera.postproc@1.0 \
