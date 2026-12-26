@@ -618,8 +618,6 @@ PRODUCT_PACKAGES += \
     libsilkybrightnesscore \
     libsmartcharging \
     libsn100u_fw \
-    libtextclassifier_hash \
-    libtflite \
     libthha \
     libtrm \
     libvia-ril \
