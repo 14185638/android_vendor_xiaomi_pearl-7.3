@@ -547,7 +547,7 @@ PRODUCT_PACKAGES += \
     libdisplayfeatureservice \
     libdlbdsservice \
     libellv \
-    libformatter \
+    libformatter_pearl \
     libgpu_aux \
     libgralloc_metadata \
     libgralloctypes_mtk \
