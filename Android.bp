@@ -18301,7 +18301,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_modulehelper",
                 "libmtkcam_hwutils",
                 "libmtkcam.debugwrapper",
-                "android.frameworks.displayservice@1.0",
+                "lineage.frameworks.displayservice@1.0",
                 "libhidlbase",
                 "libc++",
                 "libc",
