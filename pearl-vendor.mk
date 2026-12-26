@@ -539,6 +539,7 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.mizone.cpupolicy \
     libcom.xiaomi.mizone.decoupleutil \
     libcom.xiaomi.mizone \
+    libcom.xiaomi.pluginutil2 \
     libcom.xiaomi.pluginutils \
     libcomposer_ext \
     libdeflicker \
