@@ -6,6 +6,11 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/pearl
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/dsi_m12a_36_02_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_m12a_36_02_0a_dsc_cmd_mi.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/m12a_36_02_0a_dsc_cmd_cust_silky_brightness.xml:$(TARGET_COPY_OUT_ODM)/etc/m12a_36_02_0a_dsc_cmd_cust_silky_brightness.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/m12a_36_02_0a_dsc_cmd_pq.xml:$(TARGET_COPY_OUT_ODM)/etc/m12a_36_02_0a_dsc_cmd_pq.xml \
+    vendor/xiaomi/pearl/proprietary/odm/etc/screen_light.xml:$(TARGET_COPY_OUT_ODM)/etc/screen_light.xml \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6895/ParameterDB_ae.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6895/ParameterDB_ae.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/af/mt6895/ParameterDB_af.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/af/mt6895/ParameterDB_af.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/awb/mt6895/ParameterDB_awb.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/awb/mt6895/ParameterDB_awb.db \
@@ -206,8 +211,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP20.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP20.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP236.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP236.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek-64b.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.4-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.4-service.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek-64b.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.security.keymint-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.mitee.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
@@ -221,7 +227,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/smartcharging_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/smartcharging_init.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/tee-supplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee-supplicant.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms-service.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.xiaomi.hardware.mfidoca@1.0-miteeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.mfidoca@1.0-miteeservice.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.xiaomi.hardware.mlipay@1.1-miteeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.mlipay@1.1-miteeservice.rc \
@@ -232,9 +241,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/xiaomi/pearl/proprietary/vendor/etc/libnfc-nxp-pnscr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp-pnscr.conf \
     vendor/xiaomi/pearl/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/smartpa_param/tfa98xx_device.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_device.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/smartpa_param/tfa98xx_ringtone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_ringtone.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/smartpa_param/tfa98xx_voice.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_voice.bin \
@@ -312,16 +323,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/mitee/ta/f13010e0-2ae1-11e5-896a0002a5d5c51d.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/f13010e0-2ae1-11e5-896a0002a5d5c51d.ta
 
 PRODUCT_PACKAGES += \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
-    libGLES_mali \
     consumerir.common \
     gatekeeper.mitee \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
-    gralloc.common \
     vulkan.mali \
     sensors.elliptic@2.0 \
     sensors.mius.proximity \
@@ -331,7 +334,6 @@ PRODUCT_PACKAGES += \
     libFrameRecord \
     libNoFpsActor \
     libOpenCL \
-    libSQLiteModule_VER_ALL \
     libaal_cust \
     libaal_key \
     libaal_mtk \
@@ -344,35 +346,22 @@ PRODUCT_PACKAGES += \
     libbluetooth_mtk_pure \
     libbluetooth_relayer \
     libbluetoothem_mtk \
-    libcamalgo.utility \
     libcamerasensorinfoxiaomi \
     libcares_naptr \
     libcarrierconfig \
-    libcodec2_mtk_vdec \
-    libcodec2_mtk_venc \
     libcodec2_vpp_dolby_plugin \
-    libcom.xiaomi.metadatautils \
-    libcom.xiaomi.pluginutils \
-    libcomposer_ext \
     libdapparamstorage \
     libdeccfg \
     libdolbyeglplugin \
     libdolbyottcameracontrol \
     libdolbyplugin \
     libdre \
-    libgpu_aux \
-    libgpud \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
     libgz_gp_client \
-    libgz_uree \
     libhdrvideo \
     libmfido_mitee \
-    libmialgo_utils \
     libmigpese@1.0 \
     libmlipay_mitee \
     libmlipay_mitee@1.1 \
-    libmml \
     libmnetlink_v104 \
     libmt_mitee \
     libmtk_bsg \
@@ -387,7 +376,6 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnotifyaudiohal \
     libpixelflinger \
-    libpqframework \
     librgbwlightsensor \
     libsoter \
     libstagefrightdolby \
@@ -400,28 +388,16 @@ PRODUCT_PACKAGES += \
     liburee_meta_drmkeyinstall \
     libvpu5 \
     arm.graphics-V1-ndk_platform \
-    lib3a.ae.core \
-    lib3a.ae \
     lib3a.af.assist.models1d \
     lib3a.af.assist.models2d \
-    lib3a.awb.core \
-    lib3a.log \
     libaal_cust_func \
     libaalservice \
     libaiawb_fs_model \
     libaiawb_moon_model \
     libaiawb_sun_model \
-    libcam.hal3a.log \
     libcam.halsensor.hwintegration \
-    libcam.halsensor \
-    libcamalgo.platform2 \
     libcamalgo.util1 \
     libcamalgo.util2 \
-    libcameracustom.camera_calibration.core \
-    libcameracustom.cfg_setting.core \
-    libcameracustom.imgsensor.core \
-    libcameracustom.lens \
-    libcameracustom \
     libccd \
     libgamehdr \
     libgpudataproducer \
@@ -438,20 +414,7 @@ PRODUCT_PACKAGES += \
     libimgsys_traw \
     libimgsys_utils \
     libimgsys_wpe \
-    libmtkcam.atmseventmgr \
-    libmtkcam.debugwrapper \
-    libmtkcam.eventcallback \
-    libmtkcam_metadata \
-    libmtkcam_modulehelper \
-    libmtkcam_stdutils \
-    libmtkcam_sysutils \
-    libmtkcam_tuning_utils \
-    libmtkcam_ulog \
     libnir_neon_driver \
-    libpq_cust_base \
-    libpqparamparser \
-    libpqpconfig \
-    mtk000_mipi_raw_IdxMgr \
     mtk000_mipi_raw_tuning \
     pearlgc02m1_mipi_raw_IdxMgr \
     pearlgc02m1_mipi_raw_tuning \
@@ -467,29 +430,14 @@ PRODUCT_PACKAGES += \
     vendor.dolby.hardware.dms@2.0 \
     vendor.mediatek.hardware.camera.atms@1.0 \
     vendor.mediatek.hardware.camera.bgservice@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.1 \
-    vendor.mediatek.hardware.composer_ext@1.0 \
-    vendor.mediatek.hardware.pq@2.1 \
-    vendor.mediatek.hardware.pq@2.10 \
-    vendor.mediatek.hardware.pq@2.11 \
-    vendor.mediatek.hardware.pq@2.12 \
-    vendor.mediatek.hardware.pq@2.13 \
-    vendor.mediatek.hardware.pq@2.14 \
-    vendor.mediatek.hardware.pq@2.15 \
-    vendor.mediatek.hardware.pq@2.2 \
-    vendor.mediatek.hardware.pq@2.3 \
-    vendor.mediatek.hardware.pq@2.4 \
-    vendor.mediatek.hardware.pq@2.5 \
-    vendor.mediatek.hardware.pq@2.6 \
-    vendor.mediatek.hardware.pq@2.7 \
-    vendor.mediatek.hardware.pq@2.8 \
-    vendor.mediatek.hardware.pq@2.9 \
     vendor.mediatek.hardware.videotelephony@1.0 \
     vendor.xiaomi.hardware.micharge@1.0 \
     vendor.xiaomi.hardware.soterservice@1.0 \
     vendor.xiaomi.hardware.tidaservice@1.0 \
     vendor.xiaomi.hardware.tidaservice@1.1 \
     vendor.xiaomi.hardware.tidaservice@1.2 \
+    APUWareApusysAidlServer \
+    APUWareUtilsAidlServer \
     com.xiaomi.plugin.arcsoftsr \
     com.xiaomi.plugin.capbokeh \
     com.xiaomi.plugin.dc \
@@ -509,27 +457,40 @@ PRODUCT_PACKAGES += \
     com.xiaomi.plugin.tetrassr \
     fingerprint.fpc.default \
     hwcomposer.mtk_common \
-    android.hardware.camera.provider@2.6-impl-mediatek \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    vendor.mediatek.hardware.camera.atms@1.0-impl \
-    vendor.mediatek.hardware.camera.bgservice@1.1-impl \
-    vendor.mediatek.hardware.pq@2.15-impl \
-    vendor.mediatek.hardware.camera.isphal@1.1-impl \
+    android.hardware.graphics.allocator-V2-mediatek \
+    mapper.mediatek \
+    vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
+    vendor.mediatek.hardware.pq_aidl-impl \
+    vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
+    vendor.xiaomi.hardware.aidlbgservice-V1-impl \
     jcos_nq_client-v1 \
     lib3a.ae.pipe \
-    lib3a.cculog \
-    libAITrackingAFMgr \
+    libAF \
     libArcNetMtk \
     libBasicModule \
+    libBlAlgointf \
+    libHISCppAlgos \
     libHalSuperSensorServer \
     libHalSuperSensorServerCWrapper \
+    libHardwareBacklightcore \
+    libMiPhotoFilter \
+    libSQLiteModule_VER_ALL \
     libSuperSensor \
     libSuperSensorCPU \
     libSuperSensorProcessor \
     lib_sr_models \
-    libaaa_gma \
+    libaaa_flickerutil \
+    libaal_sec \
+    libaedv \
+    libalAILDC \
+    libalAI_Seg \
     libalCFR \
     libalLDC \
+    libalNN \
+    libalNN_engine \
+    libalNN_gpu \
+    libalgobaseutils \
     libalhLDC \
     libanc_calibration_parser \
     libanc_supervq \
@@ -541,37 +502,70 @@ PRODUCT_PACKAGES += \
     libarcsoft_hdr_detection \
     libarcsoft_high_dynamic_range \
     libarcsoft_low_light_hdr \
-    libarcsoft_mf_superresolution \
     libarcsoft_portrait_lighting \
     libarcsoft_portrait_lighting_c \
+    libarcsoft_super_night_detection \
     libarcsoft_super_night_raw \
     libarcsoft_supernight \
     libbeauty_face_interface \
     libc++_shared \
-    libcam.hal3a.guard \
+    libcam.halsensor.hwintegration_mt6895 \
     libcamalgo.WarpMapResizer \
     libcamalgo.dngop \
-    libcamalgo.eis \
-    libcamalgo.fdft \
-    libcamalgo.fsc \
-    libcamalgo.gyro \
     libcamalgo.hdr10p \
-    libcamalgo.lmv \
-    libcamalgo.mcnr \
-    libcamalgo.n3d \
     libcamalgo.platform \
-    libcamalgo.vsdofUtil \
+    libcamalgo.utility \
     libcamalgo.warp \
+    libcamera_metadata \
     libcamera_scene \
     libcameraplatforminfoxiaomi \
+    libcamlog \
+    libcdsprpc \
+    libceres \
+    libcodec2_aidl \
+    libcodec2_fsr \
+    libcodec2_hal_common \
+    libcodec2_hidl_plugin \
+    libcodec2_mtk_c2store \
+    libcodec2_mtk_vdec \
+    libcodec2_mtk_venc \
+    libcodec2_vpp_AIMEMC_plugin \
+    libcodec2_vpp_AISR_plugin \
+    libcodec2_vpp_chdr_plugin \
+    libcodec2_vpp_fa_plugin \
+    libcodec2_vpp_ft_plugin \
+    libcodec2_vpp_mi_plugin \
+    libcodec2_vpp_roi_plugin \
+    libcom.xiaomi.debug \
+    libcom.xiaomi.eventcallback \
+    libcom.xiaomi.grallocutils \
+    libcom.xiaomi.metadatautils \
+    libcom.xiaomi.mizone.cpupolicy \
+    libcom.xiaomi.mizone.decoupleutil \
+    libcom.xiaomi.mizone \
+    libcom.xiaomi.pluginutils \
+    libcomposer_ext \
+    libdeflicker \
+    libdfintf \
+    libdisplayfeature \
+    libdisplayfeatureservice \
     libdlbdsservice \
-    libfeature.hdr10 \
-    libfeaturepolicy \
-    libfeaturepolicy_dbhandler \
+    libellv \
+    libformatter \
+    libgpu_aux \
+    libgralloc_metadata \
+    libgralloctypes_mtk \
     libgwsdv2-ril \
     libgwsdv3-ril \
+    libgz_uree \
     libheichal \
+    libhidltransport \
+    libhis_face_tracking \
+    libhis_motion_tracker \
     libimagebuffer_wrapper \
+    libion_mtk \
+    libion_ulit \
+    libladder \
     libmiStereoFactoryRemapBasicLib \
     libmiStereoFactoryRemapLib \
     libmiai_deblur \
@@ -580,25 +574,44 @@ PRODUCT_PACKAGES += \
     libmialgo_aio_seg \
     libmialgo_ie_capture \
     libmialgo_sd \
+    libmialgo_utils \
+    libmialgo_video_seg_depth \
     libmialgoengine \
     libmialgoengine2 \
+    libmibokeh_845_video \
     libmipc \
     libmiphone_capture_bokeh \
     libmiphone_preview_bokeh \
+    libmiphone_preview_bokeh_mono \
+    libmiphone_preview_depth \
+    libmiphone_preview_mdbokeh \
+    libmorpho_video_stabilizer \
     libmpbase \
     libmt_mitee@1.3 \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
     libmtkcam_3rdcalibration \
-    libmtkcam_thirdparty.customzone \
+    libmtkcam_hal_custom_utils \
+    libmtkcam_metadata_ext \
     libmtkconfig \
     libmtkconfigutils \
     libmtkisp_metadata_v2 \
+    libmtkisp_metadata_v3_12 \
     libmtkmipc-ril \
     libmtknetcap \
     libmtkrilutils \
     libmtktinyxml \
     libmtkutils \
+    libmvpu_wrapper \
+    libneuron_graph_delegate.mtk \
+    libomp \
+    libpqcustutils \
+    libpqframework \
+    libpqhdrmetaparser \
+    libpqsharememory \
+    libpqtuning \
+    libpqxmlflagparser \
+    libpqxmlparser \
     libratconfig \
     librelight_only \
     libremosaic_wrapper \
@@ -606,12 +619,19 @@ PRODUCT_PACKAGES += \
     librfs_warp \
     librilfusion \
     libsdk_sr \
+    libsdrparser \
+    libsilkybrightnesscore \
     libsmartcharging \
     libsn100u_fw \
+    libstagefright_aidl_bufferpool2 \
+    libstagefright_bufferpool@2.0.1 \
+    libtextclassifier_hash \
+    libtflite \
     libthha \
     libtrm \
     libvia-ril \
     libviamipc-ril \
+    libvideoBokeh \
     libvideofilter_only \
     libvidhance \
     libvidhance_active_ois \
@@ -623,29 +643,42 @@ PRODUCT_PACKAGES += \
     libvidhance_stabilizer \
     libvidhance_super_stabilization \
     libvpu \
+    libwa_opticalzoomfactor \
+    libwa_sat \
     libwpfa \
     ls_nq_client-v1 \
+    aristotleimx596_mipi_raw_IdxMgr \
+    aristotleimx707_mipi_raw_IdxMgr \
+    aristotleov13b10_mipi_raw_IdxMgr \
+    aristotleov50d_mipi_raw_IdxMgr \
+    lib3a.ae.core \
+    lib3a.ae \
     lib3a.af.assist \
     lib3a.af.assist.utils \
     lib3a.af.core \
     lib3a.af \
     lib3a.aishutter \
     lib3a.alsflicker \
+    lib3a.awb.core \
     lib3a.awbsync \
+    lib3a.cculog \
     lib3a.custom.ae \
     lib3a.flash \
     lib3a.flicker \
+    lib3a.log \
     lib3a.sensors.color \
     lib3a.sensors.flicker \
     lib3a.stat \
     libAIODcore \
     libAIOTcore \
+    libAITrackingAFMgr \
     libDBAccessor_ISP \
     libMtkMediaController \
     libSonyIMX519PdafWrapper \
     lib_bsscore \
     libaaa_afassist \
     libaaa_feature \
+    libaaa_gma \
     libaaa_ltm \
     libaaa_ltmx \
     libaaa_tnc \
@@ -661,6 +694,7 @@ PRODUCT_PACKAGES += \
     libaicapturecore \
     libaidepth_tuning \
     libalgo.aosp.log \
+    libapiwrapper \
     libapudcutils \
     libcam.3a_isp.utils \
     libcam.afmgr \
@@ -670,8 +704,10 @@ PRODUCT_PACKAGES += \
     libcam.hal3a.afassitmgr \
     libcam.hal3a.cctsvr.v4l2 \
     libcam.hal3a.ctrl \
+    libcam.hal3a.guard \
     libcam.hal3a.ircutdrv \
     libcam.hal3a.lensdrv \
+    libcam.hal3a.log \
     libcam.hal3a.lscMgrApi \
     libcam.hal3a.oisdrv \
     libcam.hal3a.ozoomdrv \
@@ -700,6 +736,7 @@ PRODUCT_PACKAGES += \
     libcam.halisp.plugin \
     libcam.halisp.utils \
     libcam.halisp.v4l2 \
+    libcam.halsensor \
     libcam.isptuning.v4l2 \
     libcam.peripheralcontroller \
     libcam.tuningcachemgr \
@@ -718,12 +755,22 @@ PRODUCT_PACKAGES += \
     libcamalgo.ais2.mfnr \
     libcamalgo.ais2.mstm \
     libcamalgo.bss \
+    libcamalgo.eis \
+    libcamalgo.fdft \
+    libcamalgo.fsc \
     libcamalgo.fus \
+    libcamalgo.gyro \
+    libcamalgo.lmv \
     libcamalgo.lsc \
+    libcamalgo.mcnr \
     libcamalgo.mfnr \
+    libcamalgo.n3d \
+    libcamalgo.platform2 \
     libcamalgo.rotate \
+    libcamalgo.tsfs \
     libcamalgo.vaidepth \
     libcamalgo.vainr \
+    libcamalgo.vsdofUtil \
     libcamalgo.vsf \
     libcamera.custom.af_assist_buf_mgr \
     libcamera.custom.af_assist_buf_mgr_open \
@@ -736,13 +783,20 @@ PRODUCT_PACKAGES += \
     libcameracustom.camera.3a \
     libcameracustom.camera.isp \
     libcameracustom.camera.sensors \
+    libcameracustom.camera_calibration.core \
     libcameracustom.camera_exif \
+    libcameracustom.cfg_setting.core \
     libcameracustom.eis \
     libcameracustom.flashlight \
+    libcameracustom.imgsensor.core \
+    libcameracustom.lens \
     libcameracustom.plugin \
+    libcameracustom \
+    libcameracustom_camera_db_ext \
     libeffecthal.base \
     libfeature.face \
     libfeature.fwmvp \
+    libfeature.hdr10 \
     libfeature.mcnr \
     libfeature.stereo.provider \
     libfeature.vainr.hal \
@@ -753,6 +807,8 @@ PRODUCT_PACKAGES += \
     libfeature_rss \
     libfeature_vrp \
     libfeatureiodrv_mem \
+    libfeaturepolicy \
+    libfeaturepolicy_dbhandler \
     libimgsys_cmt \
     libimgsys_main \
     libimgsys_sensor \
@@ -762,6 +818,11 @@ PRODUCT_PACKAGES += \
     libmdla_ut \
     libmfllcore \
     libmgr3a.adapt \
+    libmml \
+    libmmlpqImpl \
+    libmtkcam.atmseventmgr \
+    libmtkcam.debugwrapper \
+    libmtkcam.eventcallback \
     libmtkcam.featurepipe.capture \
     libmtkcam.featurepipe.depthmap \
     libmtkcam.featurepipe.p2g \
@@ -785,9 +846,16 @@ PRODUCT_PACKAGES += \
     libmtkcam_diputils \
     libmtkcam_dma_map \
     libmtkcam_exif \
+    libmtkcam_externalisploader \
     libmtkcam_faceResultHandler \
+    libmtkcam_fdWarpConvert \
     libmtkcam_grallocutils \
+    libmtkcam_grallocutils_aidlv2helper \
     libmtkcam_hal3a_provider \
+    libmtkcam_hal_aidl_common \
+    libmtkcam_hal_aidl_device \
+    libmtkcam_hal_aidl_provider \
+    libmtkcam_hal_aidl_utils \
     libmtkcam_hal_android_app_cbadaptor \
     libmtkcam_hal_android_common \
     libmtkcam_hal_android_device \
@@ -802,10 +870,7 @@ PRODUCT_PACKAGES += \
     libmtkcam_hal_core_utils \
     libmtkcam_hal_custom \
     libmtkcam_hal_custom_provider \
-    libmtkcam_hal_hidl_common \
-    libmtkcam_hal_hidl_device \
-    libmtkcam_hal_hidl_provider \
-    libmtkcam_hal_hidl_utils \
+    libmtkcam_hal_custom_state \
     libmtkcam_hwnode \
     libmtkcam_hwutils \
     libmtkcam_hwutils_android \
@@ -820,10 +885,13 @@ PRODUCT_PACKAGES += \
     libmtkcam_jsondata \
     libmtkcam_mapping_mgr \
     libmtkcam_metaconv \
+    libmtkcam_metadata \
     libmtkcam_metastore \
     libmtkcam_modulefactory_custom \
     libmtkcam_modulefactory_utils \
+    libmtkcam_modulehelper \
     libmtkcam_packutils \
+    libmtkcam_pip \
     libmtkcam_pipeline \
     libmtkcam_pipeline_fbm \
     libmtkcam_pipelinemodel_capture \
@@ -838,54 +906,96 @@ PRODUCT_PACKAGES += \
     libmtkcam_prerelease \
     libmtkcam_proc \
     libmtkcam_request_requlator \
+    libmtkcam_salmgr \
     libmtkcam_sensorcontrol \
     libmtkcam_simager \
+    libmtkcam_stdutils \
     libmtkcam_streamutils \
     libmtkcam_synchelper \
+    libmtkcam_sysutils \
     libmtkcam_thirdparty.core \
     libmtkcam_thirdparty.customer \
+    libmtkcam_thirdparty.customzone \
     libmtkcam_thirdparty.mtk \
     libmtkcam_thirdparty \
+    libmtkcam_tuning_utils \
+    libmtkcam_ulog \
     libmtkcm_ipc_dummy \
+    libneuron_runtime \
     libpda_usdriver \
+    libpq_sec \
+    libpqconfig \
+    libpqparamparser \
     libstereoinfoaccessor_vsdof \
     libvainr_model \
+    mtk000_mipi_raw_IdxMgr \
     se_nq_extn_client-v1 \
     vendor.dolby.hardware.dms@2.0-impl \
+    vendor.mediatek.hardware.apuware.apusys-V5-ndk \
+    vendor.mediatek.hardware.apuware.utils-V1-ndk \
+    vendor.mediatek.hardware.camera.atms-V1-ndk \
+    vendor.mediatek.hardware.camera.bgservice-V1-ndk \
     vendor.mediatek.hardware.camera.ccap@1.0 \
     vendor.mediatek.hardware.camera.device@3.6 \
     vendor.mediatek.hardware.camera.frhandler@1.0 \
+    vendor.mediatek.hardware.camera.isphal-V1-ndk \
     vendor.mediatek.hardware.camera.isphal@1.0 \
     vendor.mediatek.hardware.camera.isphal@1.1 \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
+    vendor.mediatek.hardware.composer_ext-V1-ndk \
+    vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.engineermode@1.0 \
     vendor.mediatek.hardware.engineermode@1.1 \
     vendor.mediatek.hardware.engineermode@1.2 \
     vendor.mediatek.hardware.engineermode@1.3 \
+    vendor.mediatek.hardware.graphics-V1-ndk \
+    vendor.mediatek.hardware.mmagent-V1-ndk \
+    vendor.mediatek.hardware.mmlpq-V3-ndk \
+    vendor.mediatek.hardware.mmlpq-V4-ndk \
+    vendor.mediatek.hardware.mms-V1-ndk \
+    vendor.mediatek.hardware.mtkpower@1.0 \
     vendor.mediatek.hardware.mtkradioex@2.0 \
     vendor.mediatek.hardware.mtkradioex@3.0 \
+    vendor.mediatek.hardware.pq_aidl-V7-ndk \
+    vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
+    vendor.xiaomi.hardware.displayfeature@1.0 \
+    vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
     SoterService \
     android.hardware.security.keymint-service.mitee.xml \
     android.hardware.security.secureclock-service.mitee.xml \
     android.hardware.security.sharedsecret-service.mitee.xml \
     gnss-mtk.xml \
+    manifest_allocator.xml \
+    manifest_apuware_apusys_aidl.xml \
+    manifest_apuware_utils_aidl.xml \
+    manifest_cameraprovider.xml \
+    manifest_hwcomposer.xml \
     manifest_media_c2_V1_1_default.xml \
+    manifest_media_c2_default.xml \
+    manifest_mmlpq.xml \
     manifest_vendor.dolby.hardware.dms.xml \
+    mapper.mediatek.xml \
+    vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
     vendor.xiaomi.hardware.micharge@1.0.xml \
     batterysecret \
     ccci_mdinit \
     ccci_rpcd \
+    displayfeature \
     em_hidl \
     fidoca_mitee \
-    android.hardware.media.c2@1.2-mediatek-64b \
+    android.hardware.graphics.composer@3.4-service \
+    android.hardware.media.c2-mediatek-64b \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@1.0-service.mitee \
-    android.hardware.graphics.allocator@4.0-service-mediatek.mt6895 \
+    android.hardware.graphics.allocator-V2-service-mediatek.mt6895 \
     camerahalserver \
     mtkfusionrild \
     vendor.dolby.hardware.dms@2.0-service \
-    vendor.mediatek.hardware.pq@2.2-service \
+    vendor.mediatek.hardware.mmlpq@V1-service \
+    vendor.mediatek.hardware.mms-service \
+    vendor.mediatek.hardware.pq_aidl-service \
+    vendor.xiaomi.hardware.displayfeature_aidl-service \
     vendor.xiaomi.hardware.micharge@1.0-service \
     vendor.xiaomi.hardware.secure_element@1.2-service \
     vtservice_hidl \
@@ -924,17 +1034,56 @@ PRODUCT_PACKAGES += \
     vendor_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_pearlov64b_mipi_raw_ISP_param_db \
     vendor_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_pearls5k4h7_mipi_raw_ISP_mapping_db \
     vendor_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_pearls5k4h7_mipi_raw_ISP_param_db \
-    vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek \
+    vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek \
+    vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek_mt6895 \
     vendor_bin_hw_camerahalserver \
-    vendor_lib64_egl_libGLES_mali_so \
-    vendor_lib64_hw_android_hardware_camera_provider@2_6-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
-    vendor_lib64_hw_gralloc_common_so \
-    vendor_lib64_hw_vendor_mediatek_hardware_camera_atms@1_0-impl_so \
-    vendor_lib64_hw_vendor_mediatek_hardware_camera_bgservice@1_1-impl_so \
-    vendor_lib64_hw_vendor_mediatek_hardware_pq@2_15-impl_so \
+    vendor_lib_hw_vulkan_mali_so \
+    vendor_lib_arm_graphics-V1-ndk_platform_so \
+    vendor_lib_lib3a_af_assist_models1d_so \
+    vendor_lib_lib3a_af_assist_models2d_so \
+    vendor_lib_libaal_cust_func_so \
+    vendor_lib_libaalservice_so \
+    vendor_lib_libaiawb_fs_model_so \
+    vendor_lib_libaiawb_moon_model_so \
+    vendor_lib_libaiawb_sun_model_so \
+    vendor_lib_libcam_halsensor_hwintegration_so \
+    vendor_lib_libcamalgo_util1_so \
+    vendor_lib_libcamalgo_util2_so \
+    vendor_lib_libccd_so \
+    vendor_lib_libgamehdr_so \
+    vendor_lib_libgpudataproducer_so \
+    vendor_lib_libimgsys_adl_so \
+    vendor_lib_libimgsys_daemon_so \
+    vendor_lib_libimgsys_dip_so \
+    vendor_lib_libimgsys_drvcommon_so \
+    vendor_lib_libimgsys_gce_so \
+    vendor_lib_libimgsys_me_so \
+    vendor_lib_libimgsys_pqdip_so \
+    vendor_lib_libimgsys_system_so \
+    vendor_lib_libimgsys_taskhandler_so \
+    vendor_lib_libimgsys_tdrhal_so \
+    vendor_lib_libimgsys_traw_so \
+    vendor_lib_libimgsys_utils_so \
+    vendor_lib_libimgsys_wpe_so \
+    vendor_lib_libnir_neon_driver_so \
+    vendor_lib_mtk000_mipi_raw_tuning_so \
+    vendor_lib_pearlgc02m1_mipi_raw_IdxMgr_so \
+    vendor_lib_pearlgc02m1_mipi_raw_tuning_so \
+    vendor_lib_pearlov16a1_mipi_raw_IdxMgr_so \
+    vendor_lib_pearlov16a1_mipi_raw_tuning_so \
+    vendor_lib_pearlov64b_mipi_raw_IdxMgr_so \
+    vendor_lib_pearlov64b_mipi_raw_tuning_so \
+    vendor_lib_pearls5k4h7_mipi_raw_IdxMgr_so \
+    vendor_lib_pearls5k4h7_mipi_raw_tuning_so \
+    vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
+    vendor_lib64_hw_mapper_mediatek_so \
+    vendor_lib64_hw_vendor_mediatek_hardware_camera_isphal_aidl@1_0-impl_so \
+    vendor_lib64_hw_vendor_mediatek_hardware_pq_aidl-impl_so \
     vendor_lib64_hw_vulkan_mali_so \
+    vendor_lib64_aristotleimx596_mipi_raw_IdxMgr_so \
+    vendor_lib64_aristotleimx707_mipi_raw_IdxMgr_so \
+    vendor_lib64_aristotleov13b10_mipi_raw_IdxMgr_so \
+    vendor_lib64_aristotleov50d_mipi_raw_IdxMgr_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_lib3a_ae_core_so \
     vendor_lib64_lib3a_ae_so \
@@ -948,6 +1097,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_lib3a_alsflicker_so \
     vendor_lib64_lib3a_awb_core_so \
     vendor_lib64_lib3a_awbsync_so \
+    vendor_lib64_lib3a_cculog_so \
     vendor_lib64_lib3a_custom_ae_so \
     vendor_lib64_lib3a_flash_so \
     vendor_lib64_lib3a_flicker_so \
@@ -957,12 +1107,14 @@ PRODUCT_PACKAGES += \
     vendor_lib64_lib3a_stat_so \
     vendor_lib64_libAIODcore_so \
     vendor_lib64_libAIOTcore_so \
+    vendor_lib64_libAITrackingAFMgr_so \
     vendor_lib64_libDBAccessor_ISP_so \
     vendor_lib64_libMtkMediaController_so \
     vendor_lib64_libSonyIMX519PdafWrapper_so \
     vendor_lib64_lib_bsscore_so \
     vendor_lib64_libaaa_afassist_so \
     vendor_lib64_libaaa_feature_so \
+    vendor_lib64_libaaa_gma_so \
     vendor_lib64_libaaa_ltm_so \
     vendor_lib64_libaaa_ltmx_so \
     vendor_lib64_libaaa_tnc_so \
@@ -983,6 +1135,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libaicapturecore_so \
     vendor_lib64_libaidepth_tuning_so \
     vendor_lib64_libalgo_aosp_log_so \
+    vendor_lib64_libapiwrapper_so \
     vendor_lib64_libapudcutils_so \
     vendor_lib64_libcam_3a_isp_utils_so \
     vendor_lib64_libcam_afmgr_so \
@@ -992,6 +1145,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcam_hal3a_afassitmgr_so \
     vendor_lib64_libcam_hal3a_cctsvr_v4l2_so \
     vendor_lib64_libcam_hal3a_ctrl_so \
+    vendor_lib64_libcam_hal3a_guard_so \
     vendor_lib64_libcam_hal3a_ircutdrv_so \
     vendor_lib64_libcam_hal3a_lensdrv_so \
     vendor_lib64_libcam_hal3a_log_so \
@@ -1043,15 +1197,24 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcamalgo_ais2_mfnr_so \
     vendor_lib64_libcamalgo_ais2_mstm_so \
     vendor_lib64_libcamalgo_bss_so \
+    vendor_lib64_libcamalgo_eis_so \
+    vendor_lib64_libcamalgo_fdft_so \
+    vendor_lib64_libcamalgo_fsc_so \
     vendor_lib64_libcamalgo_fus_so \
+    vendor_lib64_libcamalgo_gyro_so \
+    vendor_lib64_libcamalgo_lmv_so \
     vendor_lib64_libcamalgo_lsc_so \
+    vendor_lib64_libcamalgo_mcnr_so \
     vendor_lib64_libcamalgo_mfnr_so \
+    vendor_lib64_libcamalgo_n3d_so \
     vendor_lib64_libcamalgo_platform2_so \
     vendor_lib64_libcamalgo_rotate_so \
+    vendor_lib64_libcamalgo_tsfs_so \
     vendor_lib64_libcamalgo_util1_so \
     vendor_lib64_libcamalgo_util2_so \
     vendor_lib64_libcamalgo_vaidepth_so \
     vendor_lib64_libcamalgo_vainr_so \
+    vendor_lib64_libcamalgo_vsdofUtil_so \
     vendor_lib64_libcamalgo_vsf_so \
     vendor_lib64_libcamera_custom_af_assist_buf_mgr_so \
     vendor_lib64_libcamera_custom_af_assist_buf_mgr_open_so \
@@ -1073,10 +1236,12 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcameracustom_lens_so \
     vendor_lib64_libcameracustom_plugin_so \
     vendor_lib64_libcameracustom_so \
+    vendor_lib64_libcameracustom_camera_db_ext_so \
     vendor_lib64_libccd_so \
     vendor_lib64_libeffecthal_base_so \
     vendor_lib64_libfeature_face_so \
     vendor_lib64_libfeature_fwmvp_so \
+    vendor_lib64_libfeature_hdr10_so \
     vendor_lib64_libfeature_mcnr_so \
     vendor_lib64_libfeature_stereo_provider_so \
     vendor_lib64_libfeature_vainr_hal_so \
@@ -1087,6 +1252,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libfeature_rss_so \
     vendor_lib64_libfeature_vrp_so \
     vendor_lib64_libfeatureiodrv_mem_so \
+    vendor_lib64_libfeaturepolicy_so \
+    vendor_lib64_libfeaturepolicy_dbhandler_so \
     vendor_lib64_libgamehdr_so \
     vendor_lib64_libgpudataproducer_so \
     vendor_lib64_libimgsys_adl_so \
@@ -1111,6 +1278,8 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmdla_ut_so \
     vendor_lib64_libmfllcore_so \
     vendor_lib64_libmgr3a_adapt_so \
+    vendor_lib64_libmml_so \
+    vendor_lib64_libmmlpqImpl_so \
     vendor_lib64_libmtkcam_atmseventmgr_so \
     vendor_lib64_libmtkcam_debugwrapper_so \
     vendor_lib64_libmtkcam_eventcallback_so \
@@ -1137,9 +1306,16 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_diputils_so \
     vendor_lib64_libmtkcam_dma_map_so \
     vendor_lib64_libmtkcam_exif_so \
+    vendor_lib64_libmtkcam_externalisploader_so \
     vendor_lib64_libmtkcam_faceResultHandler_so \
+    vendor_lib64_libmtkcam_fdWarpConvert_so \
     vendor_lib64_libmtkcam_grallocutils_so \
+    vendor_lib64_libmtkcam_grallocutils_aidlv2helper_so \
     vendor_lib64_libmtkcam_hal3a_provider_so \
+    vendor_lib64_libmtkcam_hal_aidl_common_so \
+    vendor_lib64_libmtkcam_hal_aidl_device_so \
+    vendor_lib64_libmtkcam_hal_aidl_provider_so \
+    vendor_lib64_libmtkcam_hal_aidl_utils_so \
     vendor_lib64_libmtkcam_hal_android_app_cbadaptor_so \
     vendor_lib64_libmtkcam_hal_android_common_so \
     vendor_lib64_libmtkcam_hal_android_device_so \
@@ -1154,10 +1330,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_hal_core_utils_so \
     vendor_lib64_libmtkcam_hal_custom_so \
     vendor_lib64_libmtkcam_hal_custom_provider_so \
-    vendor_lib64_libmtkcam_hal_hidl_common_so \
-    vendor_lib64_libmtkcam_hal_hidl_device_so \
-    vendor_lib64_libmtkcam_hal_hidl_provider_so \
-    vendor_lib64_libmtkcam_hal_hidl_utils_so \
+    vendor_lib64_libmtkcam_hal_custom_state_so \
     vendor_lib64_libmtkcam_hwnode_so \
     vendor_lib64_libmtkcam_hwutils_so \
     vendor_lib64_libmtkcam_hwutils_android_so \
@@ -1178,6 +1351,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_modulefactory_utils_so \
     vendor_lib64_libmtkcam_modulehelper_so \
     vendor_lib64_libmtkcam_packutils_so \
+    vendor_lib64_libmtkcam_pip_so \
     vendor_lib64_libmtkcam_pipeline_so \
     vendor_lib64_libmtkcam_pipeline_fbm_so \
     vendor_lib64_libmtkcam_pipelinemodel_capture_so \
@@ -1192,6 +1366,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_prerelease_so \
     vendor_lib64_libmtkcam_proc_so \
     vendor_lib64_libmtkcam_request_requlator_so \
+    vendor_lib64_libmtkcam_salmgr_so \
     vendor_lib64_libmtkcam_sensorcontrol_so \
     vendor_lib64_libmtkcam_simager_so \
     vendor_lib64_libmtkcam_stdutils_so \
@@ -1200,16 +1375,18 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_sysutils_so \
     vendor_lib64_libmtkcam_thirdparty_core_so \
     vendor_lib64_libmtkcam_thirdparty_customer_so \
+    vendor_lib64_libmtkcam_thirdparty_customzone_so \
     vendor_lib64_libmtkcam_thirdparty_mtk_so \
     vendor_lib64_libmtkcam_thirdparty_so \
     vendor_lib64_libmtkcam_tuning_utils_so \
     vendor_lib64_libmtkcam_ulog_so \
     vendor_lib64_libmtkcm_ipc_dummy_so \
+    vendor_lib64_libneuron_runtime_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libpda_usdriver_so \
-    vendor_lib64_libpq_cust_base_so \
+    vendor_lib64_libpq_sec_so \
+    vendor_lib64_libpqconfig_so \
     vendor_lib64_libpqparamparser_so \
-    vendor_lib64_libpqpconfig_so \
     vendor_lib64_libstereoinfoaccessor_vsdof_so \
     vendor_lib64_libvainr_model_so \
     vendor_lib64_mtk000_mipi_raw_IdxMgr_so \
@@ -1222,3 +1399,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_pearlov64b_mipi_raw_tuning_so \
     vendor_lib64_pearls5k4h7_mipi_raw_IdxMgr_so \
     vendor_lib64_pearls5k4h7_mipi_raw_tuning_so
+
+# tuning_DB exact path preservation
+PRODUCT_COPY_FILES += \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ISP_info.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ISP_info.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/mt6895/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx596_mipi_raw/mt6895/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/mt6895/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleimx707_mipi_raw/mt6895/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/mt6895/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov13b10_mipi_raw/mt6895/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/aristotleov50d_mipi_raw/mt6895/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlgc02m1_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlgc02m1_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlgc02m1_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlgc02m1_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov16a1_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov16a1_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov16a1_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov16a1_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov64b_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov64b_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov64b_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearlov64b_mipi_raw/ISP_param.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/ISP_mapping.db \n    vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/ISP_param.db
