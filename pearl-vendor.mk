@@ -949,7 +949,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
     vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
-    vendor.xiaomi.hardware.displayfeature@1.0 \
     vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
     SoterService \
     android.hardware.security.keymint-service.mitee.xml \
