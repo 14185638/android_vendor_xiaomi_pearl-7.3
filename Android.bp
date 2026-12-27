@@ -8082,7 +8082,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_metaconv",
                 "libmtkcam_imgbuf_v2",
                 "libcom.xiaomi.pluginutils",
-                "libmialgoengine",
+                "libmialgoengine_13t",
                 "libcom.xiaomi.debug",
                 "libcom.xiaomi.metadatautils",
                 "libmtkcam_metastore",
@@ -8118,7 +8118,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_metaconv",
                 "libmtkcam_imgbuf_v2",
                 "libcom.xiaomi.pluginutils",
-                "libmialgoengine",
+                "libmialgoengine_13t",
                 "libcom.xiaomi.debug",
                 "libcom.xiaomi.metadatautils",
                 "libmtkcam_metastore",
@@ -8157,7 +8157,7 @@ cc_prebuilt_library_shared {
                 "libcom.xiaomi.debug",
                 "libcom.xiaomi.mizone.decoupleutil",
                 "libcom.xiaomi.metadatautils",
-                "libmialgoengine",
+                "libmialgoengine_13t",
                 "libcamlog",
                 "vendor.xiaomi.hardware.aidlbgservice-V1-ndk",
                 "vendor.xiaomi.hardware.aidlbgservice-V1-impl",
@@ -9141,6 +9141,39 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libmialgoengine.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libhardware",
+                "libnativewindow",
+                "libEGL",
+                "libGLESv2",
+                "libgralloc_extra",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmialgoengine_13t",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmialgoengine_13t.so",
             ],
             shared_libs: [
                 "libc++",

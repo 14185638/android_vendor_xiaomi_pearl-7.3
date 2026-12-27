@@ -572,6 +572,7 @@ PRODUCT_PACKAGES += \
     libmialgo_utils \
     libmialgo_video_seg_depth \
     libmialgoengine \
+    libmialgoengine_13t \
     libmialgoengine2 \
     libmibokeh_845_video \
     libmipc \
