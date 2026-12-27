@@ -14170,12 +14170,16 @@ cc_prebuilt_library_shared {
 
 // Fix pearl OS3.0.3 libcam.halsensor.so G_PCLK_BY_SCENARIO ioctl size mismatch
 // (0xc0084dc2 -> 0xc0104dc2) so u4PixelClock/lineTime/AE exposure are non-zero.
+// Also widen ARISTOTLE_BACK_WIDE HFPS metadata to 3840x2160@60 for 13T video.
 genrule {
     name: "libcam_halsensor_pclk",
     srcs: ["proprietary/vendor/lib64/mt6895/libcam.halsensor.so"],
-    tool_files: ["cammeta/patch_halsensor_pclk.sh"],
+    tool_files: [
+        "cammeta/patch_halsensor_pclk.sh",
+        "cammeta/patch_halsensor_hfps.sh",
+    ],
     out: ["libcam.halsensor.so"],
-    cmd: "cp $(in) $(out) && $(location cammeta/patch_halsensor_pclk.sh) $(out)",
+    cmd: "cp $(in) $(out) && $(location cammeta/patch_halsensor_pclk.sh) $(out) && $(location cammeta/patch_halsensor_hfps.sh) $(out)",
 }
 
 cc_prebuilt_library_shared {
@@ -19590,6 +19594,16 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+// Widen 13T libmtkcam_metastore.so HFPS metadata for ARISTOTLE_BACK_SAT and
+// ARISTOTLE_BACK_3PARTSAT from 1920x1080@60 to 3840x2160@60.
+genrule {
+    name: "libmtkcam_metastore_hfps",
+    srcs: ["proprietary/vendor/lib64/mt6895/libmtkcam_metastore.so"],
+    tool_files: ["cammeta/patch_metastore_hfps.sh"],
+    out: ["libmtkcam_metastore.so"],
+    cmd: "cp $(in) $(out) && $(location cammeta/patch_metastore_hfps.sh) $(out)",
+}
+
 cc_prebuilt_library_shared {
     name: "libmtkcam_metastore",
     owner: "xiaomi",
@@ -19599,7 +19613,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/mt6895/libmtkcam_metastore.so",
+                ":libmtkcam_metastore_hfps",
             ],
             shared_libs: [
                 "liblog",
