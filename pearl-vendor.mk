@@ -1442,3 +1442,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_25.txt \
     vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_26.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_26.txt \
     vendor/xiaomi/pearl/proprietary/odm/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_27.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/dsi_l16s_36_02_0a_dsc_vdo/miLut_27.txt
+
+# 13T gralloc IP capability XMLs (required by allocator-V2-mediatek)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml

@@ -6,7 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/pearl/libmali-r54
 
 PRODUCT_COPY_FILES += \
-    vendor/xiaomi/pearl/libmali-r54/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw.bin
+    vendor/xiaomi/pearl/libmali-r54/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw.bin \
+    vendor/xiaomi/pearl/libmali-r54/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw_reload.bin
 
 PRODUCT_PACKAGES += \
     libGLES_meow \
