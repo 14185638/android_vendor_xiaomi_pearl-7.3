@@ -15788,10 +15788,10 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libmtkcam_ulog",
                 "libcameracustom.camera_calibration.core",
-                "aristotleimx707_mipi_raw_IdxMgr",
-                "aristotleimx596_mipi_raw_IdxMgr",
-                "aristotleov50d_mipi_raw_IdxMgr",
-                "aristotleov13b10_mipi_raw_IdxMgr",
+                "pearlov64b_mipi_raw_IdxMgr",
+                "pearlov16a1_mipi_raw_IdxMgr",
+                "pearls5k4h7_mipi_raw_IdxMgr",
+                "pearlgc02m1_mipi_raw_IdxMgr",
                 "mtk000_mipi_raw_IdxMgr",
                 "libc++",
                 "libc",
@@ -18752,6 +18752,14 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+genrule {
+    name: "libmtkcam_hal_core_featurepolicy_mcnr",
+    srcs: ["proprietary/vendor/lib64/mt6895/libmtkcam_hal_core_featurepolicy.so"],
+    tool_files: ["cammeta/patch_featurepolicy_mcnr.sh"],
+    out: ["libmtkcam_hal_core_featurepolicy.so"],
+    cmd: "cp $(in) $(out) && $(location cammeta/patch_featurepolicy_mcnr.sh) $(out)",
+}
+
 cc_prebuilt_library_shared {
     name: "libmtkcam_hal_core_featurepolicy",
     owner: "xiaomi",
@@ -18761,7 +18769,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/mt6895/libmtkcam_hal_core_featurepolicy.so",
+                ":libmtkcam_hal_core_featurepolicy_mcnr",
             ],
             shared_libs: [
                 "liblog",
@@ -20597,6 +20605,14 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+genrule {
+    name: "libmtkcam_thirdparty_customer_sat",
+    srcs: ["proprietary/vendor/lib64/mt6895/libmtkcam_thirdparty.customer.so"],
+    tool_files: ["cammeta/patch_sat_mcameranum.sh"],
+    out: ["libmtkcam_thirdparty.customer.so"],
+    cmd: "cp $(in) $(out) && $(location cammeta/patch_sat_mcameranum.sh) $(out)",
+}
+
 cc_prebuilt_library_shared {
     name: "libmtkcam_thirdparty.customer",
     owner: "xiaomi",
@@ -20606,7 +20622,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/mt6895/libmtkcam_thirdparty.customer.so",
+                ":libmtkcam_thirdparty_customer_sat",
             ],
             shared_libs: [
                 "liblog",

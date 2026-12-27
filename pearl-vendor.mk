@@ -7,9 +7,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
-    vendor/xiaomi/pearl/proprietary/odm/etc/dsi_m12a_36_02_0a_dsc_cmd_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_m12a_36_02_0a_dsc_cmd_mi.xml \
-    vendor/xiaomi/pearl/proprietary/odm/etc/m12a_36_02_0a_dsc_cmd_cust_silky_brightness.xml:$(TARGET_COPY_OUT_ODM)/etc/m12a_36_02_0a_dsc_cmd_cust_silky_brightness.xml \
-    vendor/xiaomi/pearl/proprietary/odm/etc/m12a_36_02_0a_dsc_cmd_pq.xml:$(TARGET_COPY_OUT_ODM)/etc/m12a_36_02_0a_dsc_cmd_pq.xml \
     vendor/xiaomi/pearl/proprietary/odm/etc/screen_light.xml:$(TARGET_COPY_OUT_ODM)/etc/screen_light.xml \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6895/ParameterDB_ae.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6895/ParameterDB_ae.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/af/mt6895/ParameterDB_af.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/af/mt6895/ParameterDB_af.db \
