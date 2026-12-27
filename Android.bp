@@ -14168,6 +14168,16 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+// Fix pearl OS3.0.3 libcam.halsensor.so G_PCLK_BY_SCENARIO ioctl size mismatch
+// (0xc0084dc2 -> 0xc0104dc2) so u4PixelClock/lineTime/AE exposure are non-zero.
+genrule {
+    name: "libcam_halsensor_pclk",
+    srcs: ["proprietary/vendor/lib64/mt6895/libcam.halsensor.so"],
+    tool_files: ["cammeta/patch_halsensor_pclk.sh"],
+    out: ["libcam.halsensor.so"],
+    cmd: "cp $(in) $(out) && $(location cammeta/patch_halsensor_pclk.sh) $(out)",
+}
+
 cc_prebuilt_library_shared {
     name: "libcam.halsensor",
     owner: "xiaomi",
@@ -14177,7 +14187,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/mt6895/libcam.halsensor.so",
+                ":libcam_halsensor_pclk",
             ],
             shared_libs: [
                 "liblog",
