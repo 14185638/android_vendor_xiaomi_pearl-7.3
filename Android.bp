@@ -25879,7 +25879,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     check_elf_files: false,
-    required: ["vendor.mediatek.hardware.bluetooth.audio-V1-ndk"],
     prefer: true,
     soc_specific: true,
 }
@@ -26036,7 +26035,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     check_elf_files: false,
-    required: ["vendor.mediatek.hardware.bluetooth.audio-V1-ndk"],
     prefer: true,
     soc_specific: true,
 }
@@ -26667,7 +26665,6 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     relative_install_path: "hw",
     check_elf_files: false,
-    required: ["vendor.mediatek.hardware.bluetooth.audio-V1-ndk"],
     prefer: true,
     soc_specific: true,
 }

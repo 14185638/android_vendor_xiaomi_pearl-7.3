@@ -1551,4 +1551,5 @@ PRODUCT_PACKAGES += \
     mtkgnss-batching.xml \
     vendor_lib64_hw_sensors_mt6895_so \
     vendor_lib64_libDR_so \
-    vendor_lib64_libmnl_mtk_so
+    vendor_lib64_libmnl_mtk_so \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk
