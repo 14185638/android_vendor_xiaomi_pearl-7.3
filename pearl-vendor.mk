@@ -217,7 +217,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/em_hidl_user.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/em_hidl_user.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.cccimdinit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccimdinit.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.fmradio_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fmradio_drv.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.vtservice_hidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_hidl.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/miteelog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miteelog.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
@@ -339,9 +338,6 @@ PRODUCT_PACKAGES += \
     libaispq \
     libappgamepq \
     libbluetooth_hw_test \
-    libbluetooth_mtk_pure \
-    libbluetooth_relayer \
-    libbluetoothem_mtk \
     libcamerasensorinfoxiaomi \
     libcares_naptr \
     libcarrierconfig \
@@ -953,7 +949,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.keymint-service.mitee.xml \
     android.hardware.security.secureclock-service.mitee.xml \
     android.hardware.security.sharedsecret-service.mitee.xml \
-    gnss-mtk.xml \
     manifest_allocator.xml \
     manifest_apuware_apusys_aidl.xml \
     manifest_apuware_utils_aidl.xml \
@@ -1453,3 +1448,107 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/media_codecs_system_default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_system_default.xml
+
+# 13T OS3.0.302.0 (VNDK 202504) connectivity, sensors, and AIDL mmagent stack
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/agps_profiles_conf2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/agps_profiles_conf2.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Chile.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Chile.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Ecuador.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Ecuador.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Peru.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Rakuten.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Rakuten.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_SK_Telecom.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_SK_Telecom.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_SoftBank.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_SoftBank.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Sprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Sprint.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_T-Mobile_US.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_T-Mobile_US.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM1.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/wifi/nvram/wfnv_desc_data_soc70.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram/wfnv_desc_data_soc70.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/wifi/nvram/wfnv_desc_map_soc70.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram/wfnv_desc_map_soc70.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/WIFI_RAM_CODE_soc7_0_1b_t_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc7_0_1b_t_1.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/connfem.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/connfem.cfg \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/conninfra.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/conninfra.cfg \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/soc7_0_ram_bt_1b_t_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_bt_1b_t_1_hdr.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/soc7_0_ram_mcu_1b_t_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_mcu_1b_t_1_hdr.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/soc7_0_ram_wmmcu_1b_t_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_wmmcu_1b_t_1_hdr.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
+    vendor/xiaomi/pearl/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg
+
+PRODUCT_PACKAGES += \
+    android.hardware.bluetooth.audio-impl-mediatek \
+    android.hardware.gnss-impl-mediatek \
+    android.hardware.sensors@2.X-subhal-mediatek \
+    gps.default \
+    libDR \
+    libbluetooth_audio_session_aidl_mtk \
+    libbluetooth_audio_session_mediatek \
+    libbluetooth_mtk \
+    libbluetooth_mtk_pure \
+    libbluetooth_relayer \
+    libbluetoothem_mtk \
+    libbt-vendor \
+    libconnfem \
+    libem_wifi_jni \
+    libhfmanager \
+    libhfmanagerwrapper \
+    libmnl_mtk \
+    libwifi-hal-mtk \
+    libwifical \
+    libwifinvram \
+    libwifinvramdata \
+    libwifitest \
+    libwifitesttool \
+    mtk_lbs_service-impl \
+    sensors.mediatek.V2.0 \
+    sensors.touch.detect \
+    vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
+    vendor.mediatek.hardware.gnss-V3-ndk \
+    vendor.mediatek.hardware.gnss-impl \
+    vendor.mediatek.hardware.gnss.batching-V1-ndk \
+    vendor.mediatek.hardware.gnss.batching-impl \
+    vendor.mediatek.hardware.lbs-V1-ndk \
+    vendor.xiaomi.hardware.wifi.hostapd-V1-ndk \
+    vendor.xiaomi.hardware.wifi.supplicant-V1-ndk \
+    android.hardware.bluetooth-service-mediatek \
+    android.hardware.gnss-service.mediatek \
+    bt_dump \
+    gps_dump \
+    mnld \
+    mtk_agpsd \
+    mtk_lbs_service \
+    vendor.mediatek.hardware.gnss-service \
+    vendor.mediatek.hardware.mmagent-service \
+    wifi_dump \
+    wifitest \
+    wmt_launcher \
+    wmt_loader \
+    android.hardware.bluetooth-service-mediatek.rc \
+    android.hardware.gnss-service.mediatek.rc \
+    init.bt_drv.rc \
+    init.gps_drv.rc \
+    init.gps_pwr.rc \
+    init.gps_scp.rc \
+    mtk_agpsd_p.rc \
+    mtk_gnss.rc \
+    mtk_lbs_service.rc \
+    vendor.mediatek.hardware.mmagent-service.rc \
+    android.hardware.bluetooth-service-mediatek.xml \
+    gnss-default.xml \
+    gnss-mtk.xml \
+    mtk_lbs_service.xml \
+    mtkgnss-batching.xml \
+    vendor_lib64_hw_sensors_mt6895_so \
+    vendor_lib64_libDR_so \
+    vendor_lib64_libmnl_mtk_so
