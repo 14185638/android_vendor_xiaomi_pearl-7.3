@@ -27325,15 +27325,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "gnss-default.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/gnss-default.xml",
-    sub_dir: "vintf/manifest",
-    filename_from_src: true,
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "gnss-mtk.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml",

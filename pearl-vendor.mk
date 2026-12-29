@@ -1545,7 +1545,6 @@ PRODUCT_PACKAGES += \
     mtk_lbs_service.rc \
     vendor.mediatek.hardware.mmagent-service.rc \
     android.hardware.bluetooth-service-mediatek.xml \
-    gnss-default.xml \
     gnss-mtk.xml \
     mtk_lbs_service.xml \
     mtkgnss-batching.xml \
