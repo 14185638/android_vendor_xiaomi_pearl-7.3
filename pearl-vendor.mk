@@ -225,7 +225,6 @@ PRODUCT_PACKAGES += \
     libmt_mitee \
     libmtk_bsg \
     libmtkares \
-    libnir_neon_driver_ndk.mtk.vndk \
     libnotifyaudiohal \
     libpixelflinger \
     librgbwlightsensor \
@@ -285,8 +284,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.tidaservice@1.0 \
     vendor.xiaomi.hardware.tidaservice@1.1 \
     vendor.xiaomi.hardware.tidaservice@1.2 \
-    APUWareApusysAidlServer \
-    APUWareUtilsAidlServer \
     com.xiaomi.plugin.arcsoftsr \
     com.xiaomi.plugin.capbokeh \
     com.xiaomi.plugin.dc \
@@ -436,9 +433,6 @@ PRODUCT_PACKAGES += \
     libmtkcam_metadata_ext \
     libmtkisp_metadata_v2 \
     libmtkisp_metadata_v3_12 \
-    libmvpu_wrapper \
-    libneuron_graph_delegate.mtk \
-    libnputils \
     libomp \
     libpqcustutils \
     libpqframework \
@@ -520,7 +514,6 @@ PRODUCT_PACKAGES += \
     libaidepth_tuning \
     libalgo.aosp.log \
     libapiwrapper \
-    libapudcutils \
     libcam.3a_isp.utils \
     libcam.afmgr \
     libcam.chdr \
@@ -746,7 +739,6 @@ PRODUCT_PACKAGES += \
     libmtkcam_tuning_utils \
     libmtkcam_ulog \
     libmtkcm_ipc_dummy \
-    libneuron_runtime \
     libpda_usdriver \
     libpq_sec \
     libpqconfig \
@@ -756,8 +748,6 @@ PRODUCT_PACKAGES += \
     mtk000_mipi_raw_IdxMgr \
     se_nq_extn_client-v1 \
     vendor.dolby.hardware.dms@2.0-impl \
-    vendor.mediatek.hardware.apuware.apusys-V5-ndk \
-    vendor.mediatek.hardware.apuware.utils-V1-ndk \
     vendor.mediatek.hardware.camera.atms-V1-ndk \
     vendor.mediatek.hardware.camera.bgservice-V1-ndk \
     vendor.mediatek.hardware.camera.ccap@1.0 \
@@ -789,8 +779,6 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-service.mitee.xml \
     android.hardware.security.sharedsecret-service.mitee.xml \
     manifest_allocator.xml \
-    manifest_apuware_apusys_aidl.xml \
-    manifest_apuware_utils_aidl.xml \
     manifest_cameraprovider.xml \
     manifest_hwcomposer.xml \
     manifest_media_c2_default.xml \
@@ -951,7 +939,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libaidepth_tuning_so \
     vendor_lib64_libalgo_aosp_log_so \
     vendor_lib64_libapiwrapper_so \
-    vendor_lib64_libapudcutils_so \
     vendor_lib64_libcam_3a_isp_utils_so \
     vendor_lib64_libcam_afmgr_so \
     vendor_lib64_libcam_chdr_so \
@@ -1196,7 +1183,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_tuning_utils_so \
     vendor_lib64_libmtkcam_ulog_so \
     vendor_lib64_libmtkcm_ipc_dummy_so \
-    vendor_lib64_libneuron_runtime_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libpda_usdriver_so \
     vendor_lib64_libpq_sec_so \
@@ -2510,6 +2496,180 @@ PRODUCT_PACKAGES += \
     vtservice_aidl \
     vendor.mediatek.hardware.audio-V1-ndk
 
-PRODUCT_BOOT_JARS += \
-    system_ext:mediatek-ims-base \
-    system_ext:mediatek-telephony-base
+# Aristotle OS3.0.302.0 APU / NPU / NeuroPilot / M-VPU stack (2026-12-30)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/apu_miai_preview.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/apu_miai_preview.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/facesr_hd_composite_ref_4.5.10_mtkg610_apu_segapu_partblock_qualityv47r3.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/facesr_hd_composite_ref_4.5.10_mtkg610_apu_segapu_partblock_qualityv47r3.model \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_bokeh_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_bokeh_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_mdbokeh_mono_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_mdbokeh_mono_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_mdbokeh_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_mdbokeh_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_mdbokeh_portrait_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_mdbokeh_portrait_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_mdbokeh_soft_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_mdbokeh_soft_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/camera/mage_mtk_capture_mdbokeh_spin_mvpu.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mage_mtk_capture_mdbokeh_spin_mvpu.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/nn/ot/neuron_detection.mdla3_0:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_detection.mdla3_0 \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/nn/ot/neuron_tracking.mdla3_0:$(TARGET_COPY_OUT_VENDOR)/etc/nn/ot/neuron_tracking.mdla3_0
+
+PRODUCT_PACKAGES += \
+    APUWareApusysAidlServer \
+    APUWareUtilsAidlServer \
+    android.hardware.neuralnetworks-shim-service-mtk \
+    libapu_mdw \
+    libapu_mdw_batch \
+    libapu_mdw_batch_vendor \
+    libapu_mdw_ext.mtk \
+    libapu_mdw_vendor \
+    libapudcutils \
+    libapusys \
+    libapuwareaiste.mtk \
+    libapuwareapusys.mtk \
+    libapuwareapusys_v2.mtk \
+    libapuwarehmp.mtk \
+    libapuwareutils.mtk \
+    libapuwareutils_v2.mtk \
+    libapuwarexrp.mtk \
+    libapuwarexrp_v2.mtk \
+    libarcsoft_sn_mtk_apu \
+    libarmnn \
+    libarmnn_ndk.mtk \
+    libarmnn_ndk.mtk.vndk \
+    libcmdl \
+    libcmdl_ndk.mtk \
+    libcmdl_ndk.mtk.vndk \
+    libmmagent \
+    libmvpu_cic_ci_compiler \
+    libmvpu_cic_ci_compiler.mtk \
+    libmvpu_cic_ci_compiler_25 \
+    libmvpu_cic_ci_compiler_25.mtk \
+    libmvpu_cic_ci_compiler_30 \
+    libmvpu_cic_ci_compiler_30.mtk \
+    libmvpu_clc_14_cl_compiler_25 \
+    libmvpu_clc_14_cl_compiler_data_25 \
+    libmvpu_clc_14_cl_compiler_op_data_25 \
+    libmvpu_clc_14_mvpu_debuginfo_25 \
+    libmvpu_clc_14_mvpu_debuginfo_25.mtk \
+    libmvpu_clc_14_mvpu_elf_25 \
+    libmvpu_clc_14_mvpu_elf_25.mtk \
+    libmvpu_clc_14_mvpu_isa_25 \
+    libmvpu_clc_14_mvpu_utility_25 \
+    libmvpu_clc_14_mvpu_utility_25.mtk \
+    libmvpu_clc_30_mvpu_debuginfo \
+    libmvpu_clc_30_mvpu_debuginfo.mtk \
+    libmvpu_clc_30_mvpu_elf \
+    libmvpu_clc_30_mvpu_elf.mtk \
+    libmvpu_clc_30_mvpu_utility \
+    libmvpu_clc_30_mvpu_utility.mtk \
+    libmvpu_clc_cl_compiler \
+    libmvpu_clc_mvpu_debuginfo \
+    libmvpu_clc_mvpu_debuginfo.mtk \
+    libmvpu_clc_mvpu_elf \
+    libmvpu_clc_mvpu_elf.mtk \
+    libmvpu_clc_mvpu_utility \
+    libmvpu_clc_mvpu_utility.mtk \
+    libmvpu_clc_vpu_isa \
+    libmvpu_config \
+    libmvpu_config.mtk \
+    libmvpu_config_data \
+    libmvpu_engine \
+    libmvpu_engine.mtk \
+    libmvpu_engine_25 \
+    libmvpu_engine_25.mtk \
+    libmvpu_engine_25_pub \
+    libmvpu_engine_25_pub.mtk \
+    libmvpu_engine_30 \
+    libmvpu_engine_30.mtk \
+    libmvpu_engine_pub \
+    libmvpu_engine_pub.mtk \
+    libmvpu_pattern \
+    libmvpu_pattern.mtk \
+    libmvpu_pattern_25 \
+    libmvpu_pattern_25.mtk \
+    libmvpu_pattern_25_pub \
+    libmvpu_pattern_25_pub.mtk \
+    libmvpu_pattern_30 \
+    libmvpu_pattern_30.mtk \
+    libmvpu_pattern_pub \
+    libmvpu_pattern_pub.mtk \
+    libmvpu_runtime \
+    libmvpu_runtime.mtk \
+    libmvpu_runtime_25 \
+    libmvpu_runtime_25.mtk \
+    libmvpu_runtime_25_pub \
+    libmvpu_runtime_25_pub.mtk \
+    libmvpu_runtime_30 \
+    libmvpu_runtime_30.mtk \
+    libmvpu_runtime_builtin \
+    libmvpu_runtime_builtin.mtk \
+    libmvpu_runtime_builtin_25 \
+    libmvpu_runtime_builtin_25.mtk \
+    libmvpu_runtime_pub \
+    libmvpu_runtime_pub.mtk \
+    libmvpu_wrapper \
+    libmvpuop25_mtk_cv \
+    libmvpuop25_mtk_cv.mtk \
+    libmvpuop25_mtk_nn \
+    libmvpuop25_mtk_nn.mtk \
+    libmvpuop30_mtk_nn \
+    libmvpuop30_mtk_nn.mtk \
+    libmvpuop_mtk_cv \
+    libmvpuop_mtk_cv.mtk \
+    libmvpuop_mtk_nn \
+    libmvpuop_mtk_nn.mtk \
+    libneuralnetworks_sl_driver_mtk_prebuilt \
+    libneuron_adapter_mgvi \
+    libneuron_graph_delegate.mtk \
+    libneuron_graph_delegate.mtk_vendor \
+    libneuron_runtime \
+    libneuron_runtime.5 \
+    libneuron_runtime_mtk \
+    libneuron_sys_util.mtk \
+    libneuron_wrapper \
+    libneuronservice_adapter.mtk \
+    libneuronusdk_adapter.9.mtk \
+    libneuronusdk_adapter.mtk \
+    libnir_neon_driver_ndk.mtk \
+    libnir_neon_driver_ndk.mtk.vndk \
+    libnpagent \
+    libnpagent_server \
+    libnputils \
+    libportrait_repair_apu \
+    libtflite_mtk \
+    libtflite_mtk.mtk \
+    libtflite_mtk_vendor \
+    manifest_apuware_apusys_aidl.xml \
+    manifest_apuware_utils_aidl.xml \
+    neuronservice-mtk-default.rc \
+    vendor.mediatek.hardware.apuware.aiste-V1-ndk \
+    vendor.mediatek.hardware.apuware.apusys-V5-ndk \
+    vendor.mediatek.hardware.apuware.apusys-V5-ndk_vendor \
+    vendor.mediatek.hardware.apuware.apusys@1.0 \
+    vendor.mediatek.hardware.apuware.apusys@2.0 \
+    vendor.mediatek.hardware.apuware.apusys@2.1 \
+    vendor.mediatek.hardware.apuware.hmp@1.0 \
+    vendor.mediatek.hardware.apuware.utils-V1-ndk \
+    vendor.mediatek.hardware.apuware.utils-V1-ndk_vendor \
+    vendor.mediatek.hardware.apuware.utils@1.0 \
+    vendor.mediatek.hardware.apuware.utils@2.0 \
+    vendor.mediatek.hardware.apuware.utils@2.0_vendor \
+    vendor.mediatek.hardware.apuware.xrp-V1-ndk \
+    vendor.mediatek.hardware.apuware.xrp@1.0 \
+    vendor.mediatek.hardware.apuware.xrp@2.0 \
+    vendor.mediatek.hardware.mmagent@1.0 \
+    vendor.mediatek.hardware.mmagent@1.1 \
+    vendor.mediatek.hardware.neuropilot.agent-V1-ndk \
+    vendor.mediatek.hardware.neuropilot.agent@1.0 \
+    vendor.mediatek.hardware.neuropilot.agent@1.1 \
+    vendor.mediatek.hardware.neuropilot.agent@1.2 \
+    vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk \
+    vendor.mediatek.hardware.neuropilot.neuronservice-V1-ndk_vendor \
+    vendor.mediatek.hardware.neuropilot.neuronservice.neuronservice.mediatek \
+    vendor_lib64_libapudcutils_so \
+    vendor_lib64_libmmagent_so \
+    vendor_lib64_libneuron_adapter_mgvi_so \
+    vendor_lib64_libneuron_runtime_5_so \
+    vendor_lib64_libneuron_runtime_so \
+    vendor_lib64_libneuron_wrapper_so
+
+PRODUCT_PACKAGES += \
+    ImsService \
+    MtkGbaService \
+    MtkTelephonyAssist
