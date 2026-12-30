@@ -73,4 +73,5 @@
  <Param name="VIR_MTK_VOIP_IIR_ENH_SUPPORT" value="yes" />
  <Param name="VIR_MTK_VOIP_IIR_MIC_SUPPORT" value="yes" />
  <Param name="CUST_XML_DIR" value="/data/vendor/audiohal/audio_param/" />
+ <Param name="PHONECALL_ACOUSTIC_SHOCK" value="no" />
 </AudioParamOptions>

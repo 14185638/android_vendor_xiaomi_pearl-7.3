@@ -25,8 +25,8 @@
 		</CategoryType>
 	</CategoryTypeList>
 	<ParamUnit>
-		<Param name="dl_total_gain" type="short_array"/>
-		<Param name="dl_digital_gain" type="short_array"/>
+		<Param name="dl_total_gain" type="double_array"/>
+		<Param name="dl_digital_gain" type="double_array"/>
 		<Param name="dl_analog_gain" type="short_array"/>
 		<Param name="dl_total_gain_decimal" type="short_array"/>
 		<Param name="dl_analog_type" type="int"/><!-- the corresponding analog type for dl_analog_gain -->

@@ -17,7 +17,6 @@
 <virtualSpnOverride mccmncspn="22201tiscalimobile" name="Tiscali Mobile"/>
 <virtualSpnOverride mccmncspn="22201COOP" name="Coop"/>
 <virtualSpnOverride mccmncspn="22201Noverca" name="Noverca"/>
-<virtualSpnOverride mccmncspn="22201Kena Mobile" name="Kena Mobile"/>
 <virtualSpnOverride mccmncspn="22207Noverca" name="Noverca"/>
 <virtualSpnOverride mccmncspn="22210BT Italia" name="BT Italia Mobile"/>
 <virtualSpnOverride mccmncspn="22210ERG" name="ERG Mobile"/>
@@ -45,7 +44,6 @@
 <virtualSpnOverride mccmncspn="46601統一超商" name="統一超商"/>
 <virtualSpnOverride mccmncspn="46692家樂福電信" name="家樂福"/>
 <virtualSpnOverride mccmncspn="20404中国电信" name="中国电信"/>
-<virtualSpnOverride mccmncspn="45403中国电信" name="中国电信"/>
 <virtualSpnOverride mccmncspn="46001京东通信" name="京东通信"/>
 <virtualSpnOverride mccmncspn="46001阿里通信" name="阿里通信"/>
 <virtualSpnOverride mccmncspn="204048.ta Δ" name="8.ta"/>

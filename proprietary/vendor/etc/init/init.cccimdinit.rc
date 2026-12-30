@@ -20,25 +20,21 @@ on post-fs-data
 #    mkdir /data/vendor/md3 0770 system radio
     restorecon /data/vendor/md3
 
-    mkdir /data/vendor_de/md 0770 system radio
-    restorecon /data/vendor_de/md
+    mkdir /data/vendor/md 0770 system radio
+    restorecon /data/vendor/md
 
     restorecon_recursive /mnt/vendor/protect_f
     restorecon_recursive /mnt/vendor/protect_s
 
 #SeLinux
 
+setprop vendor.md_ee_reset_time.debug 0
+
 service ccci_mdinit /vendor/bin/ccci_mdinit 0
     user system
-    group radio system
+    group radio system wakelock
     class core
     priority -20
     ioprio rt 4
-    oneshot
-
-service ccci3_mdinit /vendor/bin/ccci_mdinit 2
-    user system
-    group radio system
-    class core
     oneshot
 

@@ -5,7 +5,6 @@
 			<Category name="Default"/>
 			<Category name="App1"/>
 			<Category name="App2"/>
-			<Category name="VOW_ENROLL"/>
 		</CategoryType>
 		<CategoryType name="Application">
 			<!-- tunable -->
@@ -32,5 +31,6 @@
 	</CategoryTypeList>
 	<ParamUnit>
 		<Param name="ul_gain" type="byte_array"/>
+		<Param name="swagc_ignore" type="byte_array"/>
 	</ParamUnit>
 </ParamUnitDesc>

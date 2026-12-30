@@ -1,0 +1,17 @@
+cc_library_shared {
+    name: "lib_speech_enh",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: [
+        "speech_enh_shim.c",
+    ],
+    shared_libs: [
+        "libmtkspparser",
+        "libMtkSpeechEnh",
+    ],
+    // Keep both dependencies in DT_NEEDED so the audio HAL can resolve all
+    // mtk_arsi_* entry points through this library handle.
+    ldflags: [
+        "-Wl,--no-as-needed",
+    ],
+}

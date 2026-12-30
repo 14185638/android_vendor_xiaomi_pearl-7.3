@@ -22,7 +22,7 @@
 			<Category name="VoiceUnLk" visible="false" />
 			<Category name="Customization2" visible="false" />
 			<Category name="CUSTOMIZATION3"/>
-			<Category name="FastRecord" visible="true"/>
+			<Category name="FastRecord" visible="false"/>
 			<Category name="Unprocessed"/>
 			<Category name="IncallRecord"/>
 			<Category name="KTV" wording="In Ear Monitor"/>

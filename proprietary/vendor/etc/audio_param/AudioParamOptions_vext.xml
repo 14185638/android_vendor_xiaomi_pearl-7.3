@@ -44,20 +44,25 @@
  <Param name="MTK_A2DP_OFFLOAD_SUPPORT" value="yes" />
  <Param name="MTK_TTY_SUPPORT" value="" />
  <Param name="MTK_AUDIO_A2DP_LATENCY_IMPROVE" value="yes" />
- <Param name="MTK_BT_HEARING_AID_SUPPORT" value="" />
+ <Param name="MTK_BT_HEARING_AID_SUPPORT" value="yes" />
  <Param name="MTK_SPK_AP_SWMIX_PROCESS" value="" />
  <Param name="MTK_AUDIODSP_SUPPORT" value="yes" />
  <Param name="MTK_INCALL_HANDSFREE_DMNR" value="no" />
  <Param name="MTK_VOW_SUPPORT" value="yes" />
+ <Param name="MTK_VOW_BARGE_IN_SUPPORT" value="yes" />
  <Param name="MTK_VOW_AMAZON_SUPPORT" value="no" />
- <Param name="MTK_VOW_GVA_SUPPORT" value="no" />
- <Param name="MTK_VOW_DUAL_MIC_SUPPORT" value="yes" />
- <Param name="MTK_VOW_MAX_PDK_NUMBER" value="2" />
+ <Param name="MTK_VOW_GVA_SUPPORT" value="yes" />
+ <Param name="MTK_VOW_DUAL_MIC_SUPPORT" value="" />
+ <Param name="MTK_VOW_MAX_PDK_NUMBER" value="0" />
  <Param name="MTK_VOW_MULTI_KEYPHRASE_SUPPORT" value="" />
  <Param name="MTK_VOW_SINGLE_MIC_SELECT" value="" />
  <Param name="MTK_VOW_RECORD_CONCURRENT" value="" />
  <Param name="MTK_VOW_NORMAL_RECORD_ENROLL" value="yes" />
  <Param name="MTK_PHONE_CALL_FIXED_48K_SAMPLERATE" value="yes" />
+ <Param name="MTK_TC10_FEATURE" value="" />
+ <Param name="MTK_TC10_IN_HOUSE" value="" />
+ <Param name="MTK_VOIP_SWB_ENHANCEMENT_SUPPORT" value="" />
+ <Param name="MTK_USB_PHONECALL_WA" value="" />
  <Param name="VIR_WIFI_ONLY_SUPPORT" value="no" />
  <Param name="VIR_3G_DATA_ONLY_SUPPORT" value="no" />
  <Param name="VIR_ASR_SUPPORT" value="no" />
@@ -75,15 +80,21 @@
  <Param name="VIR_MTK_RECORD_IIR_ENH_SUPPORT" value="no" />
  <Param name="VIR_MTK_VOIP_IIR_ENH_SUPPORT" value="no" />
  <Param name="VIR_MTK_VOIP_IIR_MIC_SUPPORT" value="no" />
+ <Param name="XM_AUDIO_AP_Aurisys" value="yes" />
  <Param name="KERNEL_BUFFER_SIZE_NORMAL" value="16384" />
  <Param name="KERNEL_BUFFER_SIZE_DEEP" value="49152" />
  <Param name="KERNEL_DSPBUFFER_SIZE_DEEP" value="32768" />
  <Param name="KERNEL_DSPBUFFER_SIZE_HIFI_96K" value="49152" />
  <Param name="KERNEL_DSPBUFFER_SIZE_HIFI_192K" value="65536" />
  <Param name="DPCM_DEEP_BUFFER" value="Playback_3" />
- <Param name="MTK_AUDIO_GAME_VOICE_SUPPORT" value="yes" />
+ <Param name="AUDIO_LEGACY_CHIP_SUPPORT" value="yes" />
+ <Param name="VOW_BARGE_IN_CAPTURE" value="Capture_2" />
  <Param name="RCV_PATH_NO_ANA" value="yes" />
  <Param name="SPK_PATH_NO_ANA" value="yes" />
+ <Param name="PLAYBACK_USE_24BITS_ONLY" value="yes" />
+ <Param name="AUDIO_ULTRASOUND_24BIT_SUPPORT" value="yes" />
+ <Param name="AUDIO_ULTRASOUND_96K_SUPPORT" value="no" />
+ <Param name="PHONECALL_ACOUSTIC_SHOCK" value="no" />
  <Param name="CUST_XML_DIR" value="/data/vendor/audiohal/audio_param/" />
  <Param name="5_POLE_HS_SUPPORT" value="" />
  <Param name="VIR_MTK_USB_PHONECALL" value="yes" />

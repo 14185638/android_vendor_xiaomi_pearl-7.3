@@ -16,7 +16,7 @@
       <Param name="num of mic" value="2"/>
     </ParamUnit>
     <ParamUnit param_id="1">
-      <Param name="offload" value="1"/>
+      <Param name="offload" value="0"/>
       <Param name="num of mic" value="2"/>
     </ParamUnit>
   </ParamUnitPool>

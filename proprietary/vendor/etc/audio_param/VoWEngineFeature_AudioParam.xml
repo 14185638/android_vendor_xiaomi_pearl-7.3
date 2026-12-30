@@ -6,7 +6,7 @@
   <ParamUnitPool>
     <ParamUnit param_id="0">
       <Param name="training" value="hhaa"/>
-      <Param name="testing" value="aa"/>
+      <Param name="testing" value="hh"/>
     </ParamUnit>
   </ParamUnitPool>
 </AudioParam>

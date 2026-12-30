@@ -33,122 +33,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/mt6895/ISP_mapping.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/mt6895/ISP_mapping.db \
     vendor/xiaomi/pearl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/mt6895/ISP_param.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/pearls5k4h7_mipi_raw/mt6895/ISP_param.db \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_mgvi.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/BtInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/BtInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/FV-SAM-MTKXX.dat:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/FV-SAM-MTKXX.dat \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/HpImpedance_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/HpImpedance_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/MicInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/MicInfo_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/MicInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/MicInfo_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackACF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackACF_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackACF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackACF_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackDRC_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackDRC_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackDRC_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackDRC_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackHCF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackHCF_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackHCF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackHCF_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_AudioParam.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_CeRegion_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_CeRegion_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_AudioParam.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_CeRegion_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_CeRegion_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamTreeView.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordFIR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordFIR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVolUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVolUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVol_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVol_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_ParamTreeView.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVolUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVolUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVol_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVol_ParamUnitDesc.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SmartPa_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SmartPa_AudioParam.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SmartPa_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SmartPa_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechEchoRef_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechMagiClarity_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechMagiClarity_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechMagiClarity_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechMagiClarity_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechNetwork_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechNetwork_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechNetwork_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechNetwork_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVolUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVolUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVol_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVol_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_ParamTreeView.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBCall_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBCall_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBCall_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBCall_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBDevice_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBDevice_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBDevice_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBDevice_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Ultrasound_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Ultrasound_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Ultrasound_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Ultrasound_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/UplinkConfiguration_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/UplinkConfiguration_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/UplinkConfiguration_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/UplinkConfiguration_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPDMNR_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPDMNR_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPGeneral_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPGeneral_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVolUI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVolUI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVol_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVol_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_ParamTreeView.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2DMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2General_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2General_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2UI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2UI_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2UI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2UI_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamTreeView.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWDspAec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWDspAec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWEngineFeature_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWEngineFeature_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWEngineFeature_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWEngineFeature_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWHwVad_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWHwVad_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWHwVad_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWHwVad_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWMicSetting_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWMicSetting_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWVoiceCommand_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWVoiceCommand_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMapUL_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMapUL_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMapUL_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMapUL_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMap_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMap_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Volume_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_AudioParam.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Volume_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_ParamUnitDesc.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/tfa98xx_music.bin:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/tfa98xx_music.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/tfa98xx_ringtone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/tfa98xx_ringtone.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/tfa98xx_voice.bin:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/tfa98xx_voice.bin \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/aurisys_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/aurisys_config_hifi3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_hifi3.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/camera/CFR_para_HD.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para_HD.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/camera/CFR_para_M.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para_M.bin \
@@ -198,16 +89,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/xiaomi/pearl/proprietary/vendor/etc/dsi_l16s_36_02_0a_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dsi_l16s_36_02_0a_dsc_vdo_mi.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP01.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP02.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP02.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP09.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP09.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP12.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP12.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP17.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP17.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP18.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP18.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP20.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP20.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP236.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP236.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.4-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.4-service.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek-64b.rc \
@@ -215,11 +97,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/android.hardware.security.keymint-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.mitee.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/em_hidl_user.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/em_hidl_user.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.cccimdinit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccimdinit.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/init.vtservice_hidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_hidl.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/miteelog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miteelog.rc \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/smartcharging_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/smartcharging_init.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/tee-supplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee-supplicant.rc \
     vendor/xiaomi/pearl/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
@@ -237,9 +115,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/libnfc-nxp-pnscr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp-pnscr.conf \
     vendor/xiaomi/pearl/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
     vendor/xiaomi/pearl/proprietary/vendor/etc/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res.bin \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/smartpa_param/tfa98xx_device.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_device.bin \
     vendor/xiaomi/pearl/proprietary/vendor/etc/smartpa_param/tfa98xx_ringtone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_ringtone.bin \
@@ -264,13 +139,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/pearl/proprietary/vendor/etc/sn100u_pnx_ndi.pnscr:$(TARGET_COPY_OUT_VENDOR)/etc/sn100u_pnx_ndi.pnscr \
     vendor/xiaomi/pearl/proprietary/vendor/etc/sn100u_pnx_pcv.pnscr:$(TARGET_COPY_OUT_VENDOR)/etc/sn100u_pnx_pcv.pnscr \
     vendor/xiaomi/pearl/proprietary/vendor/etc/sn100u_pnx_sst.pnscr:$(TARGET_COPY_OUT_VENDOR)/etc/sn100u_pnx_sst.pnscr \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/special_pws_channel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/special_pws_channel.xml \
     vendor/xiaomi/pearl/proprietary/vendor/etc/thermal-yuanshen.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-yuanshen.conf \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efpnn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efpnn.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efspn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efspn.xml \
-    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-imsi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-imsi.xml \
     vendor/xiaomi/pearl/proprietary/vendor/firmware/aw8697_haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic.bin \
     vendor/xiaomi/pearl/proprietary/vendor/firmware/fm_cust.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/fm_cust.cfg \
     vendor/xiaomi/pearl/proprietary/vendor/firmware/lib3a.ccu:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu \
@@ -340,7 +209,6 @@ PRODUCT_PACKAGES += \
     libbluetooth_hw_test \
     libcamerasensorinfoxiaomi \
     libcares_naptr \
-    libcarrierconfig \
     libcodec2_vpp_dolby_plugin \
     libdapparamstorage \
     libdeccfg \
@@ -354,25 +222,15 @@ PRODUCT_PACKAGES += \
     libmigpese@1.0 \
     libmlipay_mitee \
     libmlipay_mitee@1.1 \
-    libmnetlink_v104 \
     libmt_mitee \
     libmtk_bsg \
     libmtkares \
-    libmtkcutils \
-    libmtkhardware_legacy \
-    libmtknetutils \
-    libmtkproperty \
-    libmtkrillog \
-    libmtkspparser \
-    libmtksysutils \
     libnir_neon_driver_ndk.mtk.vndk \
     libnotifyaudiohal \
     libpixelflinger \
     librgbwlightsensor \
     libsoter \
     libstagefrightdolby \
-    libstorage_otp \
-    libsysenv \
     libteecli \
     libtida_mitee@1.2 \
     libudf \
@@ -422,7 +280,6 @@ PRODUCT_PACKAGES += \
     vendor.dolby.hardware.dms@2.0 \
     vendor.mediatek.hardware.camera.atms@1.0 \
     vendor.mediatek.hardware.camera.bgservice@1.0 \
-    vendor.mediatek.hardware.videotelephony@1.0 \
     vendor.xiaomi.hardware.micharge@1.0 \
     vendor.xiaomi.hardware.soterservice@1.0 \
     vendor.xiaomi.hardware.tidaservice@1.0 \
@@ -544,8 +401,6 @@ PRODUCT_PACKAGES += \
     libgpu_aux \
     libgralloc_metadata \
     libgralloctypes_mtk \
-    libgwsdv2-ril \
-    libgwsdv3-ril \
     libgz_uree \
     libheichal \
     libhis_face_tracking \
@@ -568,7 +423,6 @@ PRODUCT_PACKAGES += \
     libmialgoengine_13t \
     libmialgoengine2 \
     libmibokeh_845_video \
-    libmipc \
     libmiphone_capture_bokeh \
     libmiphone_preview_bokeh \
     libmiphone_preview_bokeh_mono \
@@ -577,20 +431,11 @@ PRODUCT_PACKAGES += \
     libmorpho_video_stabilizer \
     libmpbase \
     libmt_mitee@1.3 \
-    libmtk-fusion-ril-prop-vsim \
-    libmtk-ril \
     libmtkcam_3rdcalibration \
     libmtkcam_hal_custom_utils \
     libmtkcam_metadata_ext \
-    libmtkconfig \
-    libmtkconfigutils \
     libmtkisp_metadata_v2 \
     libmtkisp_metadata_v3_12 \
-    libmtkmipc-ril \
-    libmtknetcap \
-    libmtkrilutils \
-    libmtktinyxml \
-    libmtkutils \
     libmvpu_wrapper \
     libneuron_graph_delegate.mtk \
     libnputils \
@@ -602,21 +447,16 @@ PRODUCT_PACKAGES += \
     libpqtuning \
     libpqxmlflagparser \
     libpqxmlparser \
-    libratconfig \
     librelight_only \
     libremosaic_wrapper \
     libremosaiclib \
     librfs_warp \
-    librilfusion \
     libsdk_sr \
     libsdrparser \
     libsilkybrightnesscore \
     libsmartcharging \
     libsn100u_fw \
     libthha \
-    libtrm \
-    libvia-ril \
-    libviamipc-ril \
     libvideoBokeh \
     libvideofilter_only \
     libvidhance \
@@ -631,7 +471,6 @@ PRODUCT_PACKAGES += \
     libvpu \
     libwa_opticalzoomfactor \
     libwa_sat \
-    libwpfa \
     ls_nq_client-v1 \
     aristotleimx596_mipi_raw_IdxMgr \
     aristotleimx707_mipi_raw_IdxMgr \
@@ -960,8 +799,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
     vendor.xiaomi.hardware.micharge@1.0.xml \
     batterysecret \
-    ccci_mdinit \
-    ccci_rpcd \
     displayfeature \
     em_hidl \
     fidoca_mitee \
@@ -971,14 +808,12 @@ PRODUCT_PACKAGES += \
     android.hardware.security.keymint@1.0-service.mitee \
     android.hardware.graphics.allocator-V2-service-mediatek.mt6895 \
     camerahalserver \
-    mtkfusionrild \
     vendor.dolby.hardware.dms@2.0-service \
     vendor.mediatek.hardware.mms-service \
     vendor.mediatek.hardware.pq_aidl-service \
     vendor.xiaomi.hardware.displayfeature_aidl-service \
     vendor.xiaomi.hardware.micharge@1.0-service \
     vendor.xiaomi.hardware.secure_element@1.2-service \
-    vtservice_hidl \
     mitee_info \
     mitee_shell \
     miteelog \
@@ -1500,7 +1335,6 @@ PRODUCT_PACKAGES += \
     libbluetoothem_mtk \
     libbt-vendor \
     libconnfem \
-    libem_wifi_jni \
     libhfmanager \
     libhfmanagerwrapper \
     libmnl_mtk \
@@ -1552,3 +1386,1130 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libDR_so \
     vendor_lib64_libmnl_mtk_so \
     vendor.mediatek.hardware.bluetooth.audio-V1-ndk
+
+# Aristotle OS3.0.302.0 Audio / Modem / Radio / NVRAM / VT AIDL stack (2026-12-30)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/AudioDump_dynamic.ds:$(TARGET_COPY_OUT_VENDOR)/etc/AudioDump_dynamic.ds \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/AudioLog_dynamic.ds:$(TARGET_COPY_OUT_VENDOR)/etc/AudioLog_dynamic.ds \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/a2dp_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/a2dp_in_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_in_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_cloud_control_white_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_cloud_control_white_list.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_config.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_em.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_em.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_framework_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_framework_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_game_effect_items.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_game_effect_items.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_mgvi.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/BtInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/BtInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/FV-SAM-MTKXX.dat:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/FV-SAM-MTKXX.dat \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/HpImpedance_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/HpImpedance_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/MicInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/MicInfo_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/MicInfo_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/MicInfo_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackACF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackACF_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackACF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackACF_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackDRC_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackDRC_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackDRC_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackDRC_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackHCF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackHCF_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackHCF_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackHCF_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_NonCeRegion_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_NonCeRegion_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolAna_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolAna_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_NonCeRegion_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_NonCeRegion_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolDigi_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolDigi_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/PlaybackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamTreeView.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Playback_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordFIR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordFIR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVolUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVol_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RecordVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVol_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_ParamTreeView.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Record_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Record_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVolUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVol_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/RingbackVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RingbackVol_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechEchoRef_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechMagiClarity_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechMagiClarity_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechMagiClarity_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechMagiClarity_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechNetwork_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechNetwork_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechNetwork_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechNetwork_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVolUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVol_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/SpeechVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechVol_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_ParamTreeView.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Speech_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Speech_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBCall_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBCall_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBCall_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBCall_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBDevice_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBDevice_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/USBDevice_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/USBDevice_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Ultrasound_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Ultrasound_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Ultrasound_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Ultrasound_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/UplinkConfiguration_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/UplinkConfiguration_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/UplinkConfiguration_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/UplinkConfiguration_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPDMNR_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPDMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPGeneral_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPGeneral_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVolUI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVolUI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVol_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPVol_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_ParamTreeView.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIP_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2DMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2General_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2General_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2UI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2UI_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2UI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2UI_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamTreeView.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoIPv2_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWDspAec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWDspAec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWEngineFeature_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWEngineFeature_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWEngineFeature_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWEngineFeature_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWHwVad_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWHwVad_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWHwVad_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWHwVad_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWMicSetting_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWMicSetting_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWVoiceCommand_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWVoiceCommand_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMapUL_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMapUL_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMapUL_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMapUL_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMap_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMap_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Volume_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_AudioParam.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_param/Volume_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Volume_ParamUnitDesc.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled_cg_enabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled_cg_enabled.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled_cg_enabled_bms_enable.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled_cg_enabled_bms_enable.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable_bms_enable.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable_bms_enable.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_bluetooth_legacy_hal.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/audiodata.db:$(TARGET_COPY_OUT_VENDOR)/etc/audiodata.db \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/aurisys_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/aurisys_config_adsp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_adsp.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/bluetooth_a2dp_offload_ums_offload_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_a2dp_offload_ums_offload_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/bluetooth_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/bluetooth_offload_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_offload_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/bluetooth_ums_offload_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_ums_offload_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP01.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP02.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP02.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP09.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP09.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP12.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP12.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP17.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP17.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP18.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP18.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_OP236.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP236.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/le_audio_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/le_audio_codec_capabilities.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/202_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/202_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/202_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/202_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/202_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/202_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_16.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_16.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/204_69.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/204_69.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/206_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/206_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/206_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/206_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/206_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/206_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/208_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/208_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/208_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/208_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/208_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/208_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/208_88.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/208_88.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/214_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/214_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/214_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/214_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/214_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/214_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/214_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/214_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/214_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/214_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/216_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/216_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/216_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/216_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/216_30.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/216_30.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/216_70.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/216_70.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/219_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/219_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/219_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/219_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/220_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/220_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/222_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/222_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/222_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/222_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/222_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/222_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/222_88.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/222_88.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/226_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/226_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/226_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/226_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/226_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/226_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/226_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/226_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/226_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/226_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/228_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/228_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/228_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/228_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/230_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/230_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/230_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/230_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/230_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/230_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/231_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/231_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/231_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/231_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/231_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/231_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/231_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/231_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/232_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/232_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/232_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/232_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/232_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/232_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/232_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/232_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/232_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/232_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_15.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_15.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_30.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_30.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_31.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_31.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_32.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_32.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_33.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_33.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_34.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_34.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/234_86.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/234_86.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/235_91.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/235_91.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/235_94.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/235_94.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_30.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_30.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/238_77.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/238_77.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/240_99.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/240_99.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/242_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/242_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/242_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/242_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/242_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/242_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/242_14.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/242_14.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/244_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/244_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/244_12.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/244_12.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/244_13.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/244_13.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/244_21.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/244_21.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/244_91.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/244_91.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/246_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/246_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/248_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/248_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/250_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/250_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/250_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/250_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/250_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/250_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/250_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/250_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/250_99.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/250_99.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/259_15.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/259_15.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_34.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_34.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/260_98.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/260_98.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_77.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_77.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/262_80.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/262_80.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/268_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/268_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/268_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/268_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/268_89.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/268_89.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/272_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/272_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/276_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/276_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/284_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/284_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/284_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/284_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/286_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/286_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/286_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/286_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/286_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/286_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/293_41.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/293_41.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/294_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/294_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/294_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/294_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/295_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/295_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/297_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/297_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_220.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_220.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_221.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_221.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_370.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_370.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_490.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_490.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_610.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_610.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_630.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_630.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_640.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_640.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_660.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_660.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_690.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_690.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/302_720.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/302_720.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_030.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_030.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_070.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_070.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_090.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_090.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_120.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_120.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_150.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_150.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_160.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_160.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_170.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_170.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_200.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_200.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_210.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_210.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_220.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_220.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_230.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_230.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_240.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_240.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_250.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_250.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_260.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_260.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_270.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_270.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_280.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_280.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_300.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_300.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_310.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_310.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_380.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_380.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_410.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_410.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_490.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_490.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_530.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_530.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_560.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_560.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_590.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_590.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_640.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_640.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_660.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_660.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_680.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_680.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_800.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_800.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/310_950.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/310_950.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_180.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_180.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_220.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_220.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_221.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_221.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_222.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_222.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_223.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_223.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_224.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_224.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_225.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_225.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_226.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_226.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_227.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_227.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_228.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_228.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_229.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_229.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_270.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_270.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_390.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_390.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_480.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_480.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_490.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_490.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_580.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_580.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_581.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_581.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_582.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_582.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_583.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_583.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_584.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_584.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_585.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_585.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_586.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_586.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_587.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_587.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_588.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_588.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_589.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_589.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/311_870.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/311_870.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/312_530.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/312_530.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/312_670.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/312_670.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/312_770.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/312_770.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/313_100.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/313_100.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/313_110.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/313_110.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/313_120.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/313_120.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/313_130.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/313_130.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/313_140.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/313_140.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/330_110.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/330_110.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_020.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_020.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_030.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_030.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_050.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_050.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_090.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_090.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/334_140.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/334_140.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/370_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/370_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_12.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_12.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_13.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_13.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_14.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_14.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_15.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_15.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_16.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_16.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_19.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_19.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_22.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_22.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_24.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_24.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_27.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_27.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_30.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_30.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_31.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_31.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_34.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_34.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_38.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_38.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_40.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_40.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_43.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_43.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_44.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_44.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_45.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_45.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_46.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_46.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_49.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_49.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_51.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_51.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_53.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_53.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_54.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_54.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_55.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_55.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_56.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_56.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_57.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_57.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_58.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_58.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_59.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_59.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_60.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_60.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_62.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_62.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_64.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_64.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_66.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_66.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_70.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_70.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_71.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_71.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_72.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_72.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_73.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_73.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_74.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_74.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_75.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_75.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_76.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_76.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_77.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_77.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_78.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_78.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_79.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_79.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_80.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_80.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_81.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_81.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_82.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_82.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_84.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_84.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_86.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_86.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_87.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_87.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_88.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_88.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_89.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_89.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_90.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_90.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_92.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_92.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_93.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_93.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_94.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_94.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_95.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_95.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_96.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_96.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_97.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_97.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/404_98.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/404_98.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_030.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_030.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_035.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_035.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_036.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_036.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_037.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_037.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_038.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_038.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_039.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_039.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_044.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_044.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_51.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_51.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_52.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_52.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_53.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_53.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_54.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_54.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_55.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_55.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_56.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_56.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_66.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_66.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_67.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_67.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_70.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_70.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_750.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_750.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_751.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_751.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_752.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_752.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_753.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_753.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_754.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_754.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_755.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_755.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_756.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_756.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_799.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_799.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_818.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_818.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_819.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_819.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_840.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_840.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_845.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_845.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_846.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_846.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_847.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_847.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_848.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_848.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_849.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_849.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_850.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_850.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_851.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_851.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_852.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_852.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_853.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_853.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_854.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_854.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_855.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_855.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_856.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_856.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_857.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_857.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_858.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_858.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_859.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_859.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_860.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_860.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_861.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_861.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_862.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_862.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_863.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_863.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_864.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_864.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_865.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_865.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_866.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_866.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_867.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_867.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_868.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_868.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_869.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_869.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_870.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_870.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_871.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_871.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_872.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_872.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_873.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_873.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_874.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_874.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_876.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_876.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_879.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_879.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_908.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_908.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_909.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_909.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_910.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_910.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_911.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_911.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_927.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_927.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/405_929.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/405_929.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/410_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/410_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/410_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/410_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/413_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/413_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/413_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/413_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/414_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/414_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/414_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/414_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/418_66.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/418_66.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/419_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/419_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/419_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/419_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/419_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/419_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/420_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/420_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/420_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/420_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/424_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/424_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/424_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/424_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/426_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/426_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/426_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/426_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/427_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/427_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/440_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/440_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/440_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/440_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/440_51.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/440_51.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/440_54.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/440_54.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/450_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/450_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/450_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/450_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/450_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/450_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/452_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/452_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/452_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/452_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_00.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_00.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_12.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_12.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_13.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_13.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_14.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_14.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_15.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_15.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_16.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_16.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_17.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_17.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_18.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_18.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_19.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_19.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_20.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_20.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_29.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_29.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/454_31.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/454_31.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/455_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/455_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/456_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/456_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/456_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/456_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/456_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/456_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_00.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_00.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_12.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_12.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/460_13.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/460_13.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_89.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_89.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_92.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_92.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_93.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_93.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_97.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_97.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/466_99.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/466_99.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/470_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/470_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/470_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/470_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/470_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/470_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/502_08.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/502_08.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/502_152.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/502_152.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/502_153.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/502_153.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/502_16.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/502_16.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/502_18.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/502_18.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_39.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_39.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_71.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_71.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_72.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_72.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/505_90.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/505_90.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/510_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/510_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/510_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/510_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/510_28.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/510_28.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/515_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/515_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/515_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/515_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/520_00.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/520_00.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/520_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/520_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/520_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/520_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/520_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/520_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/525_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/525_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/525_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/525_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/525_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/525_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/525_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/525_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/530_001.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/530_001.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/530_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/530_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/530_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/530_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/530_099.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/530_099.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/530_24.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/530_24.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/602_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/602_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/602_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/602_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/602_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/602_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/621_27.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/621_27.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/621_40.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/621_40.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/639_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/639_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/639_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/639_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/640_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/640_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/641_33.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/641_33.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/645_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/645_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/653_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/653_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/655_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/655_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/655_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/655_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/655_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/655_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/655_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/655_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/704_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/704_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/704_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/704_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/704_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/704_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/706_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/706_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/706_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/706_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/708_001.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/708_001.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/710_21.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/710_21.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/710_30.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/710_30.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/710_300.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/710_300.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/712_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/712_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/712_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/712_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/714_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/714_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/714_020.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/714_020.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/714_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/714_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/716_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/716_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/716_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/716_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/716_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/716_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/716_17.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/716_17.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/722_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/722_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/722_310.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/722_310.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/722_34.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/722_34.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_05.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_05.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_06.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_06.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_11.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_11.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_23.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_23.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/724_80.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/724_80.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_01.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_01.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_03.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_03.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_09.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_09.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/730_23.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/730_23.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/732_101.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/732_101.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/732_103.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/732_103.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/732_111.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/732_111.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/732_123.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/732_123.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/732_130.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/732_130.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/734_04.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/734_04.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/740_00.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/740_00.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/744_02.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/744_02.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/748_07.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/748_07.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/apncfg/748_10.conf:$(TARGET_COPY_OUT_VENDOR)/etc/md/apncfg/748_10.conf \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootG2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootG3.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootG3.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/Entrust.net_Certification_Authority_2048.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/Entrust.net_Certification_Authority_2048.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/EntrustRootCertificationAuthorityG2_root.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/EntrustRootCertificationAuthorityG2_root.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/GeoTrust_PCA_G3_Root.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/GeoTrust_PCA_G3_Root.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/GeoTrust_Primary_CA.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/GeoTrust_Primary_CA.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/GeoTrust_Primary_CA_G2_ECC.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/GeoTrust_Primary_CA_G2_ECC.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/GlobalSign_root_CA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/GlobalSign_root_CA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/LibertyGlobalEnterprise-Root-CA-G1.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/LibertyGlobalEnterprise-Root-CA-G1.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/Root-R3.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/Root-R3.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/Root_CA_1003.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/Root_CA_1003.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/VeriSignClass3G4.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/VeriSignClass3G4.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/VeriSignClass3G5.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/VeriSignClass3G5.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/VeriSignUniversalRootCertification.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/VeriSignUniversalRootCertification.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/ikev2/thawte.der:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/thawte.der \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/AAACertificateServices.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/AAACertificateServices.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/BaltimoreCyberTrustRoot.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/BaltimoreCyberTrustRoot.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/CertumCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/CertumCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/CertumOrganizationValidationCASHA2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/CertumOrganizationValidationCASHA2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/CertumTrustedNetworkCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/CertumTrustedNetworkCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/CyberTrustJapanPublicCAG3.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/CyberTrustJapanPublicCAG3.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertGlobalRootCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertGlobalRootG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertGlobalRootG2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertGlobalRootG3.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertGlobalRootG3.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertSHA2SecureServerCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertSHA2SecureServerCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertTLSECCP384RootG5.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertTLSECCP384RootG5.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertTLSRSA4096RootG5.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertTLSRSA4096RootG5.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DigiCertTrustedRootG4.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DigiCertTrustedRootG4.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/DomenySslDvCertificationAuthority.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/DomenySslDvCertificationAuthority.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/EntrustCertificationAuthorityL1K.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/EntrustCertificationAuthorityL1K.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthority.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/EntrustRootCertificationAuthority.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2_root.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2_root.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/GlobalSignRootCAR3.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/GlobalSignRootCAR3.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/GoDaddyRootCertificateAuthorityG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/GoDaddyRootCertificateAuthorityG2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/GoDaddySecureCertificateAuthorityG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/GoDaddySecureCertificateAuthorityG2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/KPN_BV_PKIoverheid_Organisatie_Server_CA-G3_2019.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/KPN_BV_PKIoverheid_Organisatie_Server_CA-G3_2019.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/SSLcomEVRootCertificationAuthorityRSAR2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/SSLcomEVRootCertificationAuthorityRSAR2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/SectigoRSADomainValidationSecureServerCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/SectigoRSADomainValidationSecureServerCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/StaatDerNederlandenEVRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/StaatDerNederlandenEVRootCA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/StaatderNederlandenOrganisatieServicesCA-G3.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/StaatderNederlandenOrganisatieServicesCA-G3.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/StaatderNederlandenRootCA-G3.cer:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/StaatderNederlandenRootCA-G3.cer \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/USERTrustRSACertificationAuthority.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/USERTrustRSACertificationAuthority.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/certSIGN_Enterprise_CA_Class_3_G2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/certSIGN_Enterprise_CA_Class_3_G2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/certSIGN_ROOT_CA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/certSIGN_ROOT_CA.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/certSIGN_ROOT_CA_G2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/certSIGN_ROOT_CA_G2.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/cacerts/tls/pca3-g5.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/tls/pca3-g5.crt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/04.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/04.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/06.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/06.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/08.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/08.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/12.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/12.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/13.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/13.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/14.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/14.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/16.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/16.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/18.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/18.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/19.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/19.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/20.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/20.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/21.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/21.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/22.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/22.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/26.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/26.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/28.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/28.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/30.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/30.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/31.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/31.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/32.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/32.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/34.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/34.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/38.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/38.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/42.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/42.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/44.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/44.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/46.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/46.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/47.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/47.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/48.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/48.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/55.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/55.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/57.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/57.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/59.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/59.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/60.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/60.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/62.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/62.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/66.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/66.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/68.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/68.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/70.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/70.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/72.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/72.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/74.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/74.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/76.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/76.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/78.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/78.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/80.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/80.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/82.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/82.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/83.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/83.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/84.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/84.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/86.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/86.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/88.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/88.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/90.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/90.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/93.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/93.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/94.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/94.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/95.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/95.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/2/97.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/2/97.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/08.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/08.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/10.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/10.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/11.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/11.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/12.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/12.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/13.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/13.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/30.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/30.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/34.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/34.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/38.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/38.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/42.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/42.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/44.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/44.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/46.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/46.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/48.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/48.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/52.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/52.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/54.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/54.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/56.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/56.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/58.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/58.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/60.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/60.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/62.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/62.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/63.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/63.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/64.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/64.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/65.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/65.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/66.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/66.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/68.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/68.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/70.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/70.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/72.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/72.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/74.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/74.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/3/76.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/3/76.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/00.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/00.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/01.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/01.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/04.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/04.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/05.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/05.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/10.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/10.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/12.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/12.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/13.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/13.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/14.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/14.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/15.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/15.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/16.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/16.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/17.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/17.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/18.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/18.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/19.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/19.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/20.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/20.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/21.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/21.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/22.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/22.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/24.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/24.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/25.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/25.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/26.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/26.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/27.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/27.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/28.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/28.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/29.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/29.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/34.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/34.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/36.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/36.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/37.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/37.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/38.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/38.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/52.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/52.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/54.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/54.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/55.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/55.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/56.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/56.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/57.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/57.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/60.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/60.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/66.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/66.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/70.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/70.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/4/72.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/4/72.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/05.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/05.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/10.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/10.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/14.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/14.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/15.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/15.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/20.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/20.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/25.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/25.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/28.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/28.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/30.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/30.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/36.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/36.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/37.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/37.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/39.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/39.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/41.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/41.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/42.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/42.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/43.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/43.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/44.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/44.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/46.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/46.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/47.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/47.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/48.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/48.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/49.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/49.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/52.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/52.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/5/54.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/5/54.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/03.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/03.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/04.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/04.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/05.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/05.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/06.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/06.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/07.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/07.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/08.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/08.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/09.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/09.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/10.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/10.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/11.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/11.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/12.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/12.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/13.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/13.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/14.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/14.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/15.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/15.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/16.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/16.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/17.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/17.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/18.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/18.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/19.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/19.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/20.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/20.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/21.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/21.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/22.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/22.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/23.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/23.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/24.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/24.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/25.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/25.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/26.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/26.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/27.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/27.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/28.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/28.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/29.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/29.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/30.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/30.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/31.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/31.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/32.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/32.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/33.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/33.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/34.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/34.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/35.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/35.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/36.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/36.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/37.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/37.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/38.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/38.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/39.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/39.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/41.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/41.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/42.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/42.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/43.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/43.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/45.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/45.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/46.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/46.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/47.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/47.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/48.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/48.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/49.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/49.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/51.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/51.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/52.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/52.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/53.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/53.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/54.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/54.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/55.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/55.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/57.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/57.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/58.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/58.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/6/59.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/6/59.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/02.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/02.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/04.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/04.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/06.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/06.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/08.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/08.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/10.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/10.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/12.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/12.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/14.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/14.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/16.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/16.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/22.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/22.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/24.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/24.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/30.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/30.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/32.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/32.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/34.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/34.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/36.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/36.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/38.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/38.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/40.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/40.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/44.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/44.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/46.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/46.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/48.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/48.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/7/50.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/7/50.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/md/plmn/TS25/9/01.txt:$(TARGET_COPY_OUT_VENDOR)/etc/md/plmn/TS25/9/01.txt \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_spk_bypass.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk_bypass.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/misound_res_spk_powerop.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk_powerop.bin \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/special_pws_channel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/special_pws_channel.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/ultrasound.wav:$(TARGET_COPY_OUT_VENDOR)/etc/ultrasound.wav \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/usb_audio_accessory_only_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_accessory_only_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efpnn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efpnn.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-efspn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efspn.xml \
+    vendor/xiaomi/pearl/proprietary/vendor/etc/virtual-spn-conf-by-imsi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-imsi.xml
+
+PRODUCT_PACKAGES += \
+    EngineerMode \
+    android.hardware.audio.core-impl-mediatek \
+    android.hardware.audio.effect.aidl-impl-mediatek \
+    android.hardware.audio.service-aidl.mediatek \
+    android.hardware.audio.service-aidl.mediatek.rc \
+    android.hardware.soundtrigger3-impl \
+    audio.primary.mediatek \
+    audio.r_submix.mediatek \
+    ccci_mdinit \
+    ccci_rpcd \
+    init.cccimdinit.rc \
+    init.cccirpcd.rc \
+    init.vtservice.rc \
+    init.vtservice_aidl.rc \
+    libMtkSpeechEnh \
+    libMtkSpeechEnh_swb \
+    lib_iir \
+    libaecsw_mtk \
+    libagc1sw_mtk \
+    libagc2sw_mtk \
+    libasn1c_core \
+    libasn1c_mapi \
+    libasn1c_mdmi \
+    libaudio_aidl_conversion_common_ndk_v4 \
+    libaudio_param_parser-vnd \
+    libaudiocloudctrl \
+    libaudiocompensationfilter_vendor \
+    libaudiocompensationfilterc \
+    libaudiocomponentengine_vendor \
+    libaudiocomponentenginec \
+    libaudiocustparam_vendor \
+    libaudiodcrflt_vendor \
+    libaudiofmtconv \
+    libaudioloudc \
+    libaudiopolicyconfigxml_mtk_vendor \
+    libaudioprimarydevicehalifclient \
+    libaudiosmartpamtk \
+    libaudiotoolkit \
+    libaudiotoolkit_vendor \
+    libaurisysdemo \
+    libawinicsmartpaparse \
+    libbessound_hd_mtk_vendor \
+    libblisrc32_vendor \
+    libbluetooth_audio_session_aidl_v5 \
+    libbluetooth_audio_session_v5 \
+    libcarrierconfig \
+    libccci_util \
+    libcomutils \
+    libcustom_nvram \
+    libcvsd_mtk \
+    libem_aoltest_jni \
+    libem_audio_jni \
+    libem_bleoffload_jni \
+    libem_support_jni \
+    libem_wifi_jni \
+    libfile_op \
+    libforkexecwrap \
+    libfvaudio \
+    libgwsd-ril \
+    libgwsdv2-ril \
+    libgwsdv3-ril \
+    libhwm \
+    libifcutils_mtk \
+    libimsma \
+    libimsma_adapt \
+    libimsma_rtp \
+    libimsma_socketwrapper \
+    libipsec_ims_shr \
+    libmbrainSDKv \
+    libmipc \
+    libmis6 \
+    libmisight \
+    libmisound \
+    libmisoundcrossfade \
+    libmisoundfx_mtk_aidl_ext \
+    libmnetlink_v104 \
+    libmsbc_mtk \
+    libmtk-fusion-ril-prop-vsim \
+    libmtk-ril \
+    libmtk_vt_service \
+    libmtk_vt_wrapper \
+    libmtkconfig \
+    libmtkconfigutils \
+    libmtkcutils \
+    libmtkhardware_legacy \
+    libmtklimiter_vendor \
+    libmtkmipc-ril \
+    libmtknetcap \
+    libmtknetutils \
+    libmtkproperty \
+    libmtkrillog \
+    libmtkrilutils \
+    libmtkshifter_vendor \
+    libmtkspparser \
+    libmtkspparser_swb \
+    libmtksysutils \
+    libmtktinyxml \
+    libmtkutils \
+    libnssw_mtk \
+    libnvram \
+    libnvram_sec \
+    libnxp_extamp_intf \
+    libnxpsmartpaparser \
+    libpreprocessingaidl_mtk \
+    libratconfig \
+    librilfusion \
+    libsignal \
+    libsink-mtk \
+    libsource \
+    libspeech_enh_lib \
+    libspeechparser_vendor \
+    libstorage_otp \
+    libsysenv \
+    libtranslator_mapi_v3.0 \
+    libtranslator_mdmi_v2.8.2 \
+    libtranslator_utils \
+    libtrm \
+    libvcodec_cap \
+    libvcodec_capenc \
+    libvia-ril \
+    libviamipc-ril \
+    libvow_ap_test_aa \
+    libvow_ap_test_dd \
+    libvow_ap_test_ha \
+    libvow_ap_test_hh \
+    libvow_ap_test_nn \
+    libvow_ap_test_trip_aa \
+    libvow_ap_test_trip_dd \
+    libvow_ap_test_trip_ha \
+    libvow_ap_test_trip_hh \
+    libvow_ap_test_trip_nn \
+    libvow_ap_test_vaca_aa \
+    libvow_ap_test_vaca_dd \
+    libvow_ap_test_vaca_ha \
+    libvow_ap_test_vaca_hh \
+    libvow_ap_test_vaca_nn \
+    libvow_comp_test \
+    libvt_avsync \
+    libwpfa \
+    mediatek-ims-base \
+    mediatek-ims-extension-plugin \
+    mediatek-telephony-base \
+    mtkfusionrild \
+    mtkrild.rc \
+    nvram_daemon \
+    nvram_daemon.rc \
+    sound_trigger.primary.default \
+    vendor.mediatek.hardware.atci-V1-ndk \
+    vendor.mediatek.hardware.audio-impl \
+    vendor.mediatek.hardware.audio@6.1 \
+    vendor.mediatek.hardware.bluetooth.audio@2.1-impl \
+    vendor.mediatek.hardware.mbrain-V6-ndk \
+    vendor.mediatek.hardware.mdmonitor-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.assist-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.assist-V4-ndk \
+    vendor.mediatek.hardware.mtkradioex.atci-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.cap-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.data-V3-ndk \
+    vendor.mediatek.hardware.mtkradioex.dch-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.em-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.ims-V3-ndk \
+    vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.modem-V5-ndk \
+    vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.network-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.ntn-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.se-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.sim-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.sim-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
+    vendor.mediatek.hardware.netdagent-V1-ndk \
+    vendor.mediatek.hardware.nvram-V1-ndk \
+    vendor.mediatek.hardware.nvram-impl \
+    vendor.mediatek.hardware.nvram-service \
+    vendor.mediatek.hardware.nvram-sevice.rc \
+    vendor.mediatek.hardware.videotelephony-V1-ndk \
+    vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
+    vendor.mediatek.hardware.videotelephony-impl \
+    vendor.mediatek.hardware.videotelephony@1.0 \
+    vendor_lib64_hw_audio_primary_mt6895_so \
+    vendor_lib64_hw_audio_r_submix_mt6895_so \
+    vendor_lib64_soundfx_libmisoundfx_mtk_aidl_so \
+    vtservice \
+    vtservice_aidl \
+    vendor.mediatek.hardware.audio-V1-ndk
+
+PRODUCT_BOOT_JARS += \
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
