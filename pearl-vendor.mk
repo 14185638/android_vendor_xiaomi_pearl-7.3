@@ -1371,7 +1371,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_sensors_mt6895_so \
     vendor_lib64_libDR_so \
     vendor_lib64_libmnl_mtk_so \
-    vendor.mediatek.hardware.bluetooth.audio-V1-ndk
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk.vendor
 
 # Aristotle OS3.0.302.0 Audio / Modem / Radio / NVRAM / VT AIDL stack (2026-12-30)
 PRODUCT_COPY_FILES += \
