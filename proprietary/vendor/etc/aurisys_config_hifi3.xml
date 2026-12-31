@@ -46,7 +46,7 @@
         <!-- for aurisys_scene playback with smartpa for all mixed streamout -->
         <aurisys_scenario aurisys_scenario="AURISYS_SCENARIO_DSP_PLAYBACK_SMARTPA">
             <downlink_library_name_list digital_gain_lib_name="">
-                <library name="smartpa_tfa9874"/><!--smartpa_tfaxxxx change to smartpa_tfa9874 for algorithm name-->
+                <library name="smartpa_tfaxxxx"/><!--smartpa_tfaxxxx change to smartpa_tfa9874 for algorithm name-->
             </downlink_library_name_list>
         </aurisys_scenario>
         <!-- for aurisys_scene record streamin normal -->
@@ -70,7 +70,7 @@
         <!-- for aurisys_scene call final for sph final process -->
         <aurisys_scenario aurisys_scenario="AURISYS_SCENARIO_DSP_CALL_FINAL">
             <downlink_library_name_list digital_gain_lib_name="">
-                <library name="smartpa_tfa9874"/><!--smartpa_tfaxxxx change to smartpa_tfa9874 for algorithm name-->
+                <library name="smartpa_tfaxxxx"/><!--smartpa_tfaxxxx change to smartpa_tfa9874 for algorithm name-->
             </downlink_library_name_list>
         </aurisys_scenario>
         <!-- for aurisys_scene ktv for headphone feedback process -->
@@ -297,7 +297,7 @@
         <!--"original dir is /vendor/etc/smartpa_param/"-->
         <!--original is TFAxxxx-->
         <!--original is "48000"-->
-        <library name="smartpa_tfa9874"
+        <library name="smartpa_tfaxxxx"
                  lib_path="/vendor/lib/libnxpsmartpaparser.so"
                  lib64_path="/vendor/lib64/libnxpsmartpaparser.so"
                  param_path="/vendor/etc/audio_param/"
